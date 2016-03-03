@@ -1,6 +1,6 @@
 The Console is available on the TXTs EXT connector. The pinout can be found in the TXTs documentation. You need a USB/serial converter with 3.3V capabilities. Using a 5V (or even a regular +/-12V RS232) cable may damage your TXT.
 
-Once connected at 115200 bit/s you should see the boot messages when turning the TXT on:
+Once connected at 115200 bit/s you should see the boot messages when turning the TXT on without a community firmware SD card in the SD card slot:
 
 ```
 U-Boot SPL 2013.10 (Dec 18 2014 - 12:54:08)
@@ -79,3 +79,6 @@ Sending on   Socket/fallback/fallback-net
 FT-txt: FT-txt /dev/ttyO0
 FT-txt login: 
 ```
+With a community firmware SD card, the boot messages will be slightly different, but you will end up with a login prompt as well.
+
+To drop get a bootloder console instead of booting linux, press "enter" as soon as you see the "Hit ENTER key to stop autoboot" countdown.
