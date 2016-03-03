@@ -81,4 +81,4 @@ FT-txt login:
 ```
 With a community firmware SD card, the boot messages will be slightly different, but you will end up with a login prompt as well.
 
-To drop get a bootloder console instead of booting linux, press "enter" as soon as you see the "Hit ENTER key to stop autoboot" countdown.
+To get a bootloder console instead of booting linux, press "enter" as soon as you see the "Hit ENTER key to stop autoboot" countdown.
