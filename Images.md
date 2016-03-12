@@ -14,3 +14,8 @@
 ![](ftc_app_about.png)
 ![](ftc_app_calc.png)
 ![](ftc_app_clock.png)
+
+# App upload via www
+
+![](www_main.jpeg)
+![](ftc_gui3.jpg)
