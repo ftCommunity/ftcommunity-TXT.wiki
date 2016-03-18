@@ -24,3 +24,7 @@
 
 ![](wifi_app.png)
 ![](wifi_key.png)
+
+# USB serial adapter connected to console port
+
+![](usb_serial.jpg)
