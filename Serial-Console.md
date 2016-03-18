@@ -1,6 +1,8 @@
-The Console is available on the TXTs EXT connector. The pinout can be found in the TXTs documentation. You need a USB/serial converter with 3.3V capabilities. Using a 5V (or even a regular +/-12V RS232) cable may damage your TXT.
+The Console is available on the TXTs EXT connector. The pinout can be found in the TXTs documentation. You need a USB/serial converter with 3.3V capabilities. Using a 5V (or even a regular +/-12V RS232) cable may damage your TXT. An example setup using a cheap serial USB interface is depicted below.
 
 ![Using a cheap USB serial adapter](usb_serial.jpg)
+
+Two 120 ohm resistors have been integrated into the RX and TX lines to prevent unwanted current when the USB serial adapter is not powered/conneted to USB while the TXT is powered on. This reduces the risk for the TXT even further.
 
 Once connected at 115200 bit/s you should see the boot messages when turning the TXT on without a community firmware SD card in the SD card slot:
 
