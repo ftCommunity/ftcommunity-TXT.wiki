@@ -28,3 +28,8 @@
 # USB serial adapter connected to console port
 
 ![](usb_serial.jpg)
+
+# The chimera: WeDo hub at TXT
+
+![](wedo.png)
+![](wedo_hub.jpg)
