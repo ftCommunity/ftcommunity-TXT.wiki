@@ -2,7 +2,7 @@ The Console is available on the TXTs EXT connector. The pinout can be found in t
 
 ![Using a cheap USB serial adapter](usb_serial.jpg)
 
-Two 120 ohm resistors have been integrated into the RX and TX lines to prevent unwanted current when the USB serial adapter is not powered/conneted to USB while the TXT is powered on. This reduces the risk for the TXT even further.
+Two 4.7 kohm resistors have been integrated into the RX and TX lines to prevent unwanted current when the USB serial adapter is not powered/connected to USB while the TXT is powered on. This reduces the risk for the TXT even further.
 
 Once connected at 115200 bit/s you should see the boot messages when turning the TXT on without a community firmware SD card in the SD card slot:
 
