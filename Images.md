@@ -37,3 +37,9 @@
 # First modell: Idas Ampel
 
 ![](idas_ampel.jpg)
+
+# Widgets gallery
+
+![](dial.png)
+![](bar.png)
+![](scroll.png)
