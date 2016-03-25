@@ -12,7 +12,7 @@ Background: The root password for the embedded Linux on the TXT controller is se
 
 The password can be displayed by the TXT on its info-screen; but only after root-password display was enabled:
 
-* Establish a network connection to the Connect to the TXT via SSH
+* Establish a network connection to the Connect to the TXT via SSH (see [[Prerequisites]] for IP-Addresses)
     * Login name: ROBOPro
     * Password: ROBOPro
 
@@ -28,7 +28,7 @@ Further details about enabling/ disabling root password display can be found on 
 ## Modify Boot-Options on TXT
 Before you can run the ftcommunity firmware, you will need to reconfigure the TXT to allow starting a firmware from the SD card. This needs only to be done once.
 
-**Attention: This is the only step where the TXT might get in danger of being “bricked”, so be sure to execute the command exactly as shown.**
+**Attention: This is the only step where the TXT could be “bricked”, so be sure to execute the commands exactly as shown.**
 
 * Log on to the TXT via SSH (see above under “Get TXT’s root password”)
     * Username: root
