@@ -1,0 +1,56 @@
+Overview: You need an empty micro SD card for the ftcommunity firmware. Create two partitions on the SD card. The first partition should be about 20-40 MB in size and must be formatted as FAT, the second partition can use the rest of the available space on the SD card and must be formatted as ext4.
+
+For these steps, you have to make the microSD-Card accessible in the virtual machine. When using VirtualBox this can be done in the menu of the VirtualBox window: “Devices” -> “USB” -> Name of your USB-Cardreader. The SD-card will then be made available on the guest system.
+
+## Partitioning the microSD-Card
+First, you need to find out the device name of the SD card after it was recognized by your linux system. (Note: We’re looking for the device name here, not the mountpoint. The device name usually begins with /dev. On a physical system the card could be accessed via /dev/sdf, on other systems it might be /dev/mmcblk0
+
+### Finding the device name and getting the device ready
+If – as on current Versions of Ubuntu – the partition(s) on the SD-card are mounted automatically after the card is recognized, try the command  
+``````````mount  ``````````  
+to list all mountpoints and device names. At the bottom of the list you should find the entry for the SD-card, beginning with the device name.
+
+For the next steps, you have to unmount it first:  
+``````````umount /your/mountpoint``````````
+
+in my case, for Ubuntu the command was  
+``````````umount /media/[username]/[cardname]``````````
+
+To double-check (and if ``````````mount `````````` doesn't show an entry for your SD-card) try
+ 
+``````````lsblk  ``````````   
+
+to show a list of block devices - you can try to identify your SD-card by its size.
+The device name we're looking for is the one on the top level without any lines infront of it.
+
+### Structuring the card as required
+**Attention: The following steps will erase all data on the device /dev/sdf. So make sure you really got the right device.**
+
+``````````sudo parted /dev/sdf mklabel msdos``````````
+
+``````````sudo parted -a optimal /dev/sdf mkpart primary fat32 1MB 33MB``````````
+
+``````````sudo parted -a optimal /dev/sdf mkpart primary ext2 34MB 100%``````````
+
+``````````sudo parted /dev/sdf set 1 boot on``````````
+
+``````````sudo mkfs.vfat -n BOOT /dev/sdf1``````````
+
+``````````sudo mkfs.ext4 -L ROOT /dev/sdf2``````````
+
+## Copying the files to the microSD-Card
+Now, copy the files output/images/uImage and output/images/am335x-kno_txt.dtb to the first partition (note the 1 appended to the device name) of the SD card: 
+ 
+``````````sudo mount /dev/sdf1 /mnt``````````
+
+``````````sudo cp output/images/uImage output/images/am335x-kno_txt.dtb /mnt/``````````
+
+``````````sudo umount /mnt``````````
+
+Finally, unpack output/images/rootfs.tar to the second partition (note the 2 appended to the device name) on the SD card:
+
+``````````sudo mount /dev/sdf2 /mnt``````````
+
+``````````sudo tar xvf output/images/rootfs.tar -C /mnt/``````````
+
+``````````sudo umount /mnt``````````
