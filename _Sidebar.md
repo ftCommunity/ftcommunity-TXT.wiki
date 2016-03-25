@@ -7,5 +7,5 @@
 * [[Updating the firmware with the latest changes from the repository]]
 
 **Current Info**
-*[[Images]]
-*[[Serial Console]]
+* [[Images]]
+* [[Serial Console]]
