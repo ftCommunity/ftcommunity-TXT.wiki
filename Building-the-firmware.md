@@ -1,0 +1,50 @@
+## Setting up a build system
+### Basic Linux/VirtualBox setup
+You now need some sort of Linux system to run the build process. 
+
+I used Ubuntu Desktop x64, Version 15.10 (http://www.ubuntu.com/download/desktop); installed in a VirtualBox (https://www.virtualbox.org/wiki/Downloads).  
+The steps below have been tested under these conditions.
+
+When creating a new virtual machine, be sure go assign sufficient virtual hard disk space (8GB certainly isn’t enough – I used 32GB HD-space, 3072 GB memory.
+
+### Installing the tools required to build
+The build process requires mercurial, to get the source files for the firmware, git is required. 
+Open a terminal (on Ubuntu: right-click on desktop and select “Open terminal”) and install the missing packages:
+
+``````````sudo apt-get install git``````````  
+``````````sudo apt-get install mercurial``````````
+
+## Building the ftcommunity-TXT-firmware from the sources
+Attention: Internet access is required permanently as further files (several gigabytes) have to be downloaded during the build process.
+
+All further steps are performed on the terminal and assume that we start out in the user’s home directory ~:  
+``````````cd ~``````````
+
+Fetch the source code of the ftcommunity-TXT firmware from the git repository:  
+``````````git clone https://github.com/ftCommunity/ftcommunity-TXT.git``````````
+
+This creates a new directory named ftcommunity-TXT in the current (=home) directory.   
+Change to this directory:  
+``````````cd ftcommunity-TXT``````````
+
+Now prepare the build process:  
+``````````make fischertechnik_TXT_defconfig``````````  
+(this should take only minute or so) 
+
+Now start the actual build process  
+``````````make  ``````````
+(on first run this will take several hours, depending on CPU and download speed)
+
+### Side remarks – Speeding up the build process
+To speed up the process, you can run the build process by starting the actual build process with  
+``````````BR2_JLEVEL=$(($(nproc)+1)) make``````````  
+instead of the plain “make”.
+
+### Side remarks – Missing i2c-tools
+On my first attempt the build process failed because i2c-tools-3.1.2.tar.bz2 could not be obtained. If this happens, the build process stops. You can then try to download the file manually:  
+``````````cd ~/ftcommunity-TXT/dl``````````  
+``````````wget http://sources.buildroot.net/i2c-tools-3.1.2.tar.bz2``````````
+
+Then start the build process anew – it will pick up where it left off:  
+``````````cd ~/ftcommunity-TXT``````````  
+``````````make  ``````````
