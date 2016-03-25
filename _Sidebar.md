@@ -1,0 +1,11 @@
+**[[How-to: ftcommunity-TXT firmware from scratch]]**
+* [[Prerequisites]]
+* [[Preparing the TXT controller]]
+* [[Building the firmware]]
+* [[Configuring the microSD card]]
+* [[Using the TXT with the ftcommunity firmware]]
+* [[Updating the firmware with the latest changes from the repository]]
+
+**Current Info**
+*[[Images]]
+*[[Serial Console]]
