@@ -26,7 +26,7 @@ Now you can read the root password in “Settings” -> “Info” (bottom Entry
 Further details about enabling/ disabling root password display can be found on the fischertechnik website under “Downloads” -> “Robotics (Software und mehr)” -> Section "TXT" -> “[PDF] TXT Controller Root-Zugang“ (direct link: http://www.fischertechnik.de/ResourceImage.aspx?raid=8402)
 
 ## Modify Boot-Options on TXT
-Before you can run the ftcommunity firmware, you will need to reconfigure the TXT to allow starting a firmware from the SD card. This needs only to be done once.
+Before you can run the ftcommunity firmware, you will need to reconfigure the TXT to allow starting a firmware from the SD card. This needs to be done only once.
 
 **Attention: This is the only step where the TXT could be “bricked”, so be sure to execute the commands exactly as shown.**
 
@@ -34,7 +34,7 @@ Before you can run the ftcommunity firmware, you will need to reconfigure the TX
     * Username: root
     * Password: The TXT root password obtained above
 * Then, execute the following commands:
-    (Note: These commands are current as of March 23, 2016; at this time, the final configuration of the SD-card was still under discussion. Therefore, the commands may have to be changed later. However: Should the commands below be outdated, this will not harm your TXT. The only effect of outdated commands would be that the TXT won’t be able to boot the firmware on the SD-card.)
+    _(Note: These commands are current as of March 23, 2016. At this time, the final configuration of the SD-card was still under discussion. Therefore, the commands may have to be changed later. However: Should you use the below commands although they are outdated, this will not harm your TXT. The only effect would be that the TXT won’t be able to boot the firmware on the SD-card. It will however boot the regular firmware if you just remove the SD-Card.)_
 
 ``````````fw_setenv loadsduimg "fatload mmc 0 0x80200000 uImage"``````````  
 
