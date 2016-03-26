@@ -5,7 +5,7 @@ You now need some sort of Linux system to run the build process.
 I used Ubuntu Desktop x64, Version 15.10 (http://www.ubuntu.com/download/desktop); installed in a VirtualBox (https://www.virtualbox.org/wiki/Downloads).  
 The steps below have been tested under these conditions.
 
-When creating a new virtual machine, be sure go assign sufficient virtual hard disk space (8GB certainly isn’t enough – I used 32GB HD-space, 3072 GB memory.
+When creating a new virtual machine, be sure go assign sufficient virtual hard disk space (8GB certainly isn’t enough – I used 32GB HD-space, 3072 MB memory.
 
 ### Installing the tools required to build
 The build process requires mercurial, to get the source files for the firmware, git is required. 
