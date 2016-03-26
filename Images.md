@@ -43,3 +43,7 @@
 ![](dial.png)
 ![](bar.png)
 ![](scroll.png)
+
+# The narcistic watching itself through the camera
+
+![](camera.png)
