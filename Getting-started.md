@@ -18,7 +18,9 @@ There are several options to interact with the TXT.:
     * Password: ftc
 * Web-Browser
     In addition to showing the apps (which are also listed on the TXT's main screen) the web interface allows you to upload your own apps to the TXT
-    * Address: http://[Your TXT IP - see above]
+    * Address: http://[Your TXT IP - see above]  
+    The web-infterface currently looks somewhat like this:  
+    ![](www_main.jpeg)
 
 ## Finding the apps in the file system
 The apps shown in the launcher are located here:  
