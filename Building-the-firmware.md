@@ -15,8 +15,6 @@ Open a terminal (on Ubuntu: right-click on desktop and select “Open terminal�
 ``````````sudo apt-get install mercurial``````````
 
 ## Building the ftcommunity-TXT-firmware from the sources
-Attention: Internet access is required permanently as further files (several gigabytes) have to be downloaded during the build process.
-
 All further steps are performed on the terminal and assume that we start out in the user’s home directory ~:  
 ``````````cd ~``````````
 
@@ -34,6 +32,11 @@ Now prepare the build process:
 Now start the actual build process  
 ``````````make  ``````````
 (on first run this will take several hours, depending on CPU and download speed)
+
+Attention: Internet access is required permanently during the build process as further files (several gigabytes) have to be downloaded.  
+If you intend to do an offline build and just want to download all sources previously selected via ``make fischertechnik_TXT_defconfig`` then use  
+``make source  ``  
+before the actual ``make  ``  
 
 ### Side remarks – Speeding up the build process
 To speed up the process, you can run the build process by starting the actual build process with  
