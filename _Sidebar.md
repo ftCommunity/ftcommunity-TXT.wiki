@@ -9,3 +9,6 @@
 **Current Info**
 * [[Images]]
 * [[Serial Console]]
+
+**Users' Know-how**
+* [[Getting started]]
