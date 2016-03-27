@@ -19,7 +19,8 @@ Open a terminal (on Ubuntu: right-click on desktop and select “Open terminal�
 
 ## Building the ftcommunity-TXT-firmware from the sources
 For all further steps it is assumed that we start out in the user’s home directory ~:  
-``````````cd ~``````````
+``````````cd ~``````````  
+*Note: So your local copy of the git repository will be located in the directory ~/ftcommunity-TXT (= /home/[INDIVIDUAL_USERNAME]/ftcommunity-TXT).*
 
 Fetch the source code of the ftcommunity-TXT firmware from the git repository:  
 ``````````git clone https://github.com/ftCommunity/ftcommunity-TXT.git``````````
