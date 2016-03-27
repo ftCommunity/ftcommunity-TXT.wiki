@@ -10,5 +10,6 @@
 * [[Images]]
 * [[Serial Console]]
 
-**Users' Know-how**
+**Users' Corner**
 * [[Getting started]]
+* [[General wish-list]]
