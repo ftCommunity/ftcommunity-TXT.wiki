@@ -44,6 +44,6 @@
 ![](bar.png)
 ![](scroll.png)
 
-# The narcistic watching itself through the camera
+# The TXT watching itself through the camera
 
 ![](camera.png)
