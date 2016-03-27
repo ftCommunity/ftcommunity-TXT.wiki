@@ -2,3 +2,6 @@
     * add a corresponding button to the WebIF
     * name screenshots by date, time and ideally currently running app (NetInfo_2016-03-22_13-44.png)
     * add a gallery page to the webIF
+
+    General infos on how to take a screenshot are available here (in German):  
+    https://forum.ftcommunity.de/viewtopic.php?f=8&t=2944&p=19591&hilit=screenshot#p19591
