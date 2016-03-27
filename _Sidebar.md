@@ -1,3 +1,7 @@
+**Contributors**
+* [[General wish-list]]
+* [[How to contribute]]
+
 **[[How-to: ftcommunity-TXT firmware from scratch]]**
 * [[Prerequisites]]
 * [[Preparing the TXT controller]]
@@ -12,4 +16,4 @@
 
 **Users' Corner**
 * [[Getting started]]
-* [[General wish-list]]
+
