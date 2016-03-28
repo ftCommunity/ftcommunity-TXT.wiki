@@ -11,3 +11,6 @@
     * Partition and format an SD-card and install a pre-built ftc-TXT-Firmware on it  
          Include option to restore SD-card to default (one partition, FAT32/vFAT-Formatted)
     * Pre-configure the TXT for use in the local WiFi-Network
+
+* Establish an "app store" / repository for apps developed by users
+    * could be accessible from the TXT-WebIF as additional option to install new apps: Either via upload (which is currently the only option) or via direct download from the repository
