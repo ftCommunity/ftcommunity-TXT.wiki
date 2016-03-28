@@ -13,4 +13,4 @@
     * Pre-configure the TXT for use in the local WiFi-Network
 
 * Establish an "app store" / repository for apps developed by users
-    * could be accessible from the TXT-WebIF as additional option to install new apps: Either via upload (which is currently the only option) or via direct download from the repository
+    * could be accessible from the TXT-WebIF as an additional option to install new apps (in addition to the currently available file upload-option)
