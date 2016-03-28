@@ -5,9 +5,16 @@ The following assumes that the TXT is running the ftcommunity-TXT firmware!
 * Linking the TXT to an existing WiFi Network
     * In the launcher, tap on the WiFi-App and enter your credentials
     * In the launcher, tap on the NetInfo-App and select wlan0 in the drop-down menu on top to find out the IP-Address of your TXT
-* Connecting via USB
-tbd
-* Connecting via Bluetooth
+* Connecting via USB  
+    If all works well, the TXT is shown in the Windows Device Manager (type devmgmt in the start menu to run the Device Manager) under "Network adapters" as "Generic RNDIS device" after it is plugged in.
+    * On Windows 7 / 8 the correct driver for the USB-Connection should be installed automatically and the TXT should be reachable via its default IP 192.168.7.2 **[can anyone using Win 7/Win 8 confirm this?]**.  
+    * On Windows 10 the TXT might be recognized as Serial Port (COM).
+      In this case:
+        * Download the required driver from Microsoft (http://catalog.update.microsoft.com/v7/site/ScopedViewRedirect.aspx?updateid=37e35bd4-d788-4b83-9416-f78e439f90a2) and extract the CAB-File to a location of your choice.
+        * In the Device Manager, right click on the COM-Port created by the TXT (the one that appears and disappears when you attach and detach the TXT) and select "Update Driver Software". Select "Search for driver on this computer" and in the following dialog pick the location where you extracted the driver files in the previous step. 
+        * After installation, the COM-Port should immediately disappear, instead the "Generic RNDIS device" should show up under "Network adapers". No reboot or further configuration is required, the IP is the default TXT-IP 192.168.7.2.
+
+* Connecting via Bluetooth  
 tbd
 
 ## Using the connection 
