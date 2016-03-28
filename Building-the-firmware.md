@@ -15,7 +15,8 @@ The build process requires mercurial, to get the source files for the firmware, 
 Open a terminal (on Ubuntu: right-click on desktop and select “Open terminal”) and install the missing packages:
 
 ``````````sudo apt-get install git``````````  
-``````````sudo apt-get install mercurial``````````
+``````````sudo apt-get install mercurial``````````  
+*(Note: These are the commands for Ubuntu and other distributions using apt as package management tool. Your distribution might use different tools to install missing packages.)*
 
 ## Building the ftcommunity-TXT-firmware from the sources
 For all further steps it is assumed that we start out in the user’s home directory ~:  
