@@ -15,4 +15,5 @@ To follow this guide, you need
         * on iOS eg. “Serverauditor” could be used
 
 * A Linux-System with at least 9 GB free hard disk space (as well as a fast CPU and a fast internet connection)
+    The following how-to is based on Ubuntu, but should work on other distributions as well (the commands to install missing packages git and mercurial might differ).
 
