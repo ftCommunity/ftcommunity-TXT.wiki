@@ -8,10 +8,10 @@ The following assumes that the TXT is running the ftcommunity-TXT firmware!
 * Connecting via USB on Windows  
     If all works well, the TXT is shown in the Windows Device Manager (type devmgmt in the start menu to run the Device Manager) under "Network adapters" as "Generic RNDIS device" after it is plugged in. The TXT should then be reachable via its default IP (192.168.7.2).
 
-    On some Versions of Windows (confirmed for Windows 7 x64 Pro and Windows 10 x64 Pro) the TXT might be recognized as Serial Port (COM).
+    On some Versions of Windows the TXT might be recognized as Serial Port (COM) (confirmed for Windows 10 x64 Pro), on others as RNDIS device, but with no driver installed automatically (confirmed for Windows 7).
     In this case:  
     * Download the following driver from Microsoft (http://catalog.update.microsoft.com/v7/site/ScopedViewRedirect.aspx?updateid=37e35bd4-d788-4b83-9416-f78e439f90a2) and extract the CAB-File to a location of your choice.
-    * In the Device Manager, right click on the COM-Port created by the TXT (the one that appears and disappears when you attach and detach the TXT) and select "Update Driver Software". Select "Search for driver on this computer" and in the following dialog pick the location where you extracted the driver files in the previous step. 
+    * In the Device Manager, right click on the COM-Port created by the TXT (the one that appears and disappears when you attach and detach the TXT) or the RNDIS-Device that is missing the driver and select "Update Driver Software". Select "Search for driver on this computer" and in the following dialog pick the location where you extracted the driver files in the previous step. 
     * After installation, the COM-Port should immediately disappear, instead the "Generic RNDIS device" should show up under "Network adapers".   
     The TXT should now be reachable via its default IP (192.168.7.2) without any reboot or further configuration.
 
