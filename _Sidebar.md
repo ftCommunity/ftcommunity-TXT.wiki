@@ -16,4 +16,5 @@
 
 **Users' Corner**
 * [[Getting started]]
+* [[Tricks for the factory firmware]]
 
