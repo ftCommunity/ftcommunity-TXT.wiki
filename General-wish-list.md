@@ -14,3 +14,5 @@
 
 * Establish an "app store" / repository for apps developed by users
     * could be accessible from the TXT-WebIF as an additional option to install new apps (in addition to the currently available file upload-option)
+
+* Initialize USB-RNDIS-Gadget in a way that makes windows automatically install the correct default RNDIS driver. Cf. https://github.com/ftCommunity/ftcommunity-TXT/issues/8 for the discussion and see the reference to "solution 2" there 
