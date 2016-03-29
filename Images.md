@@ -47,3 +47,7 @@
 # The TXT watching itself through the camera
 
 ![](camera.png)
+
+# Thermo sensor test app
+
+![](thermo.png)
