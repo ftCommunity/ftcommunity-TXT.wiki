@@ -2,7 +2,7 @@
 * [[General wish-list]]
 * [[How to contribute]]
 
-**[[How-to: ftcommunity-TXT firmware from scratch]]**
+**[[How to: Build and install ft:c-TXT firmware from scratch]]**
 * [[Prerequisites]]
 * [[Preparing the TXT controller]]
 * [[Building the firmware]]
