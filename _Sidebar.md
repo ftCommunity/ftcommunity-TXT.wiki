@@ -10,6 +10,9 @@
 * [[Using the TXT with the ftcommunity firmware]]
 * [[Updating the firmware with the latest changes from the repository]]
 
+**Tutorials**
+* [[FTC-FW-App-Tutorial-1]]
+
 **Current Info**
 * [[Images]]
 * [[Serial Console]]
