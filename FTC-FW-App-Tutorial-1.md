@@ -33,7 +33,7 @@ Currently all apps use the [Qt Toolkit](http://www.qt.io/) for their user
 interface. We'll thus also use Qt. A minimal python application opening
 a TXT styled window looks like this:
 
-`
+```
 #! /usr/bin/env python
 # -*- coding: utf-8 -*-
 #
@@ -51,9 +51,9 @@ class FtcGuiApplication(TxtApplication):
  
 if __name__ == "__main__":
     FtcGuiApplication(sys.argv)
-`
+```
 
-Please save this file under the name [test.py](https://github.com/ftCommunity/ftcommunity-TXT/blob/master/board/fischertechnik/TXT/app_tutorial/part1/test/test.py)
+Please save this file under the name [`test.py`](https://github.com/ftCommunity/ftcommunity-TXT/blob/master/board/fischertechnik/TXT/app_tutorial/part1/test/test.py)
 
 This app subclasses the TxtApplication class which was imported from
 TxtStyle. It creates a window labeled "Test", shows that window and
@@ -65,7 +65,7 @@ until it's closed.
 The manifest file is a simple text file containing various fields
 describing the app.
 
-`
+```
 [app]
 name: Test
 cathegory: Tests
@@ -75,13 +75,13 @@ desc: TXT app tutorial #1
 url: https://github.com/ftCommunity/ftcommunity-TXT/wiki/FTC-FW-App-Tutorial-1
 exec: test.py
 managed: yes
-`
+```
 
 The mandatory fields are name, icon, desc, exec and managed. 
 
  * **name** is the display name of the app as used e.g. in the
    launcher. It should be short enough to fit below the icon.
- * **icon** is name of the icon file. This is usually icon.png
+ * **icon** is name of the icon file. This is usually `icon.png`
  * **desc** is a short description of the app. This is currently
    only used in the web interface
  * **exec** is the name of the executable. In this example it refers
@@ -97,7 +97,7 @@ Some optional fields are also used:
  * **url** can be used to link to a web page. This will then be
    acccesible through the TXTs web interface
 
-Please save this file under the name [manifest](https://github.com/ftCommunity/ftcommunity-TXT/blob/master/board/fischertechnik/TXT/app_tutorial/part1/test/manifest)
+Please save this file under the name [`manifest`](https://github.com/ftCommunity/ftcommunity-TXT/blob/master/board/fischertechnik/TXT/app_tutorial/part1/test/manifest)
 
 # The icon
 
@@ -112,9 +112,9 @@ This icon has been created using the [Inkscape](https://inkscape.org/) but most 
 
 Now we have the three mandatory files 
 
- * **test.py** the app programm code itself
- * **manifest** the text file describing the app
- * **icon.png** the icon for the launcher
+ * `test.py` the app programm code itself
+ * `manifest` the text file describing the app
+ * `icon.png` the icon for the launcher
 
 To get these installed on the TXT they'll need to be put into a ZIP 
 archive. Any program like WinZIP should work. All three files should be
