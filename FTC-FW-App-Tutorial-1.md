@@ -104,6 +104,8 @@ Please save this file under the name [`manifest`](https://github.com/ftCommunity
 The icon can be any file in JPG or PNG format. It should be 64x64 pixels in
 size. 
 
+![icon.png](https://raw.githubusercontent.com/ftCommunity/ftcommunity-TXT/master/board/fischertechnik/TXT/app_tutorial/part1/test/icon.png)
+
 An example file can be found at [here](https://github.com/ftCommunity/ftcommunity-TXT/blob/master/board/fischertechnik/TXT/app_tutorial/part1/test/icon.png).
 
 This icon has been created using the [Inkscape](https://inkscape.org/) but most other paint programs will also do. The inkscape SVG file for this icon is also available [here](https://github.com/ftCommunity/ftcommunity-TXT/blob/master/board/fischertechnik/TXT/app_tutorial/part1/test/icon.svg)
