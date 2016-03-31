@@ -1,6 +1,7 @@
 **Contributors**
 * [[General wish-list]]
 * [[How to contribute]]
+* [[ToDos]]
 
 **[[How to: Build and install ft:c-TXT firmware from scratch]]**
 * [[Prerequisites]]
