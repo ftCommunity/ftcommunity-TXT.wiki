@@ -124,6 +124,8 @@ in the toplevel of the ZIP and not e.g. in some subfolder.
 
 A prepared archive of our little demo app is also [available](https://github.com/ftCommunity/ftcommunity-TXT/raw/master/board/fischertechnik/TXT/app_tutorial/part1/test.zip).
 
+Hint: Choose a unique name for the archive (`test.zip` actually is a bad name) as this is the name your app is stored under on the TXT internally. Apps with the same archive name are considered to be the same app and e.g. installing a different `test.zip` will overwrite our little demo. E.g. `user_jon_doe_tutorial_1_test.zip` would be a good choice. The app name stored inside the `manifest` on the other hand does not need to be unique and it must actually be short enough to fit under the icon. It doesn't hurt if two apps use the same app name although it may confuse users. In that case at least the icon should be different.
+
 # Upload it to the TXT
 
 Now use your PC's web browser to connect to the TXT. The main web page will
