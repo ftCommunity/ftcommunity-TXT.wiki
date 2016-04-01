@@ -40,7 +40,7 @@ The same can be achived with netcat. E.g. `echo "stop-app" | nc 192.168.0.12 900
 
 ## Running TXT apps on the PC
 
-Using the TXT for development still isn't very convenient. Fortunately TXT apps can be run an a PC. Currently all TXT apps are based on the [Python](https://www.python.org/) language and the [Qt Framework](http://www.qt.io/). The combination of both is named [pyqt](https://riverbankcomputing.com/software/pyqt/intro). PyQt comes pre-installed with the TXT community firmware. When running TXT apps on a PC PyQt has to be installed in the PC.
+Using the TXT for development still isn't very convenient. Fortunately TXT apps can be run an a PC. Currently all TXT apps are based on the [Python](https://www.python.org/) language and the [Qt Framework](http://www.qt.io/). The combination of both is named [PyQt](https://riverbankcomputing.com/software/pyqt/intro). PyQt comes pre-installed with the TXT community firmware. When running TXT apps on a PC PyQt has to be installed in the PC.
 
 Another approach to integrate Python with Qt is named `PySide`. We are not using PySide on the TXT. But PyQt and PySide are quite similar and it may possible to run TXT apps under PySide with minimal modifications. But this has not been tested.
 
@@ -77,4 +77,4 @@ You might notice that the Apps don't look 100% the same. One reason is a differe
 
 ### Using a Windows PC
 
-This hasn't been tested yet but it should be possible using the [Windows version of pyqt](http://www.pythonschool.net/pyqt/installing-pyqt-on-windows/). Please update these instructions if you have tested this.
+This hasn't been tested yet but it should be possible using the [Windows version of PyQt](http://www.pythonschool.net/pyqt/installing-pyqt-on-windows/). Please update these instructions if you have tested this.
