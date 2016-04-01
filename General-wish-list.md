@@ -17,9 +17,13 @@
 * Establish an "app store" / repository for apps developed by users
     * could be accessible from the TXT-WebIF as an additional option to install new apps (in addition to the currently available file upload-option)
 
+    One simple approach would be to store a app-zips on github together with a file containing a small description of each. This would then read from the TXT and presented to the user for app selection. But before we need a significant amount of apps. An app store for 3 apps doesn't make much sense ...
+
 * Initialize USB-RNDIS-Gadget in a way that makes windows automatically install the correct default RNDIS driver. Cf. https://github.com/ftCommunity/ftcommunity-TXT/issues/8 for the discussion and see the reference to "solution 2" there 
 
 * Use the USB-Cam to update configuration
     * Let it recognize the QR-Code shown by Fritz!Boxes to setup the WiFi connection
     * Let it download the corresponding app for a model - the URL could be encoded in a QR-Code 
-    * What else?
+    * Give models commands by showing them a QR-Code saying "turn right" or "move 1 meter"
+
+    Buildroot has support for the [zbar](http://zbar.sourceforge.net/) which in turn seems to provide python bindings. So everything needed is there.
