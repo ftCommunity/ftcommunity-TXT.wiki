@@ -1,4 +1,4 @@
-# Fischertechnik TXT Community Firmware Application
+# Fischertechnik TXT Community Firmware
 
 ## Tutorial #1: The first app
 
