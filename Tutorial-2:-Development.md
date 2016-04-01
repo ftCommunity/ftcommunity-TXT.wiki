@@ -1,8 +1,7 @@
 # Fischertechnik TXT Community Firmware
 
 ## Tutorial #2: Development
-
-[[Tutorial #1: The first app]] introduced a basic first app. The whole development cycle used the standard way to upload the app to the TXT via the Web interface. Unfortunately this way of developing an app is not very convenient. This tutorial will present some useful shortcuts to speed development up.
+[[Tutorial 1: The first app]] introduced a basic first app. The whole development cycle used the standard way to upload the app to the TXT via the Web interface. Unfortunately this way of developing an app is not very convenient. This tutorial will present some useful shortcuts to speed development up.
 
 ## App update via SSH
 
