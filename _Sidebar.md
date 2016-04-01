@@ -12,7 +12,7 @@
 * [[Updating the firmware with the latest changes from the repository]]
 
 **Tutorials**
-* [[FTC FW App Tutorial 1]]
+* [[FTC FW App Tutorial 1: The first app]]
 
 **Current Info**
 * [[Images]]
