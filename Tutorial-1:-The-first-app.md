@@ -155,3 +155,5 @@ Selecting it shows some of the details from the manifest file:
 ![tut1_img5.jpg](tut1_img5.jpg)
 
 The app can also be deleted from there.
+
+Continue reading [[Tutorial 2: Development]]
