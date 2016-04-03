@@ -24,7 +24,8 @@ to show a list of block devices - you can try to identify your SD-card by its si
 The device name we're looking for is the one on the top level without any lines infront of it.
 
 ### Structuring the card as required
-**Attention: The following steps will erase all data on the device /dev/sdf. So make sure you really got the right device.**
+**Attention: The following steps will erase all data on the device /dev/sdf. So make sure you really got the right device.**  
+*Note: In the below commands 'parted' uses the switch 'ext2' while mkfs refers to 'ext4'. This is correct: parted uses the switch ext2 to create a partition for (any) ext-based filesystem, the actual formatting with the desired ext4 is done by mkfs.ext4.*
 
 ``````````sudo parted /dev/sdf mklabel msdos``````````
 
