@@ -1,3 +1,4 @@
+<s>
 * Add a "Screen Shot" feature to the web-Interface.
     * add a corresponding button to the WebIF
     * name screenshots by date, time and ideally currently running app (NetInfo_2016-03-22_13-44.png)
@@ -7,7 +8,7 @@
     https://forum.ftcommunity.de/viewtopic.php?f=8&t=2944&p=19591&hilit=screenshot#p19591
 
     It's actually even easier as there's a Tool named "fbgrab" already installed on the TXT.
-
+</s>
 * Provide a (Windows)-Tool to set up the ftc-TXT-Firmware
     * Update the TXT Bootloader
     * Partition and format an SD-card and install a pre-built ftc-TXT-Firmware on it  
