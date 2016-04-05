@@ -75,7 +75,7 @@ The file `TxtStyle.py` detects that you are running the app on a PC and creates 
 
 You might notice that the Apps don't look 100% the same. One reason is a different font handling on the TXT and on the desktop PC. Furthermore the Qt and Python versions are not necessarily the same on the TXT and on the PC. Furthermore the app runs under the X11 window system on a PC while the TXT uses the QWS window manager for embedded systems. But the differences are small enough to allow for convenient app development on a PC.
 
-![Running on a TXT](tut2_img1.png) ![Running on a PC](tut2_img1.png)
+![Running on a TXT](tut2_img1.png) ![Running on a PC](tut2_img2.png)
 
 Small font rendering differences on TXT (left) and PC (right)
 
