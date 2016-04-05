@@ -56,3 +56,7 @@
 
 ![](colorange1.png)
 ![](colorange2.png)
+
+# Making screenshots with the web browser
+
+![](screenshot_web.jpg)
