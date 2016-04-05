@@ -1,14 +1,15 @@
-<s>
-* Add a "Screen Shot" feature to the web-Interface.
-    * add a corresponding button to the WebIF
+* <s>Add a "Screen Shot" feature to the web-Interface.</s>
+    * <s>add a corresponding button to the WebIF</s>
     * name screenshots by date, time and ideally currently running app (NetInfo_2016-03-22_13-44.png)
     * add a gallery page to the webIF
 
-    General infos on how to take a screenshot are available here (in German):  
-    https://forum.ftcommunity.de/viewtopic.php?f=8&t=2944&p=19591&hilit=screenshot#p19591
+    <s>General infos on how to take a screenshot are available here (in German):  
+    https://forum.ftcommunity.de/viewtopic.php?f=8&t=2944&p=19591&hilit=screenshot#p19591</s>
 
-    It's actually even easier as there's a Tool named "fbgrab" already installed on the TXT.
-</s>
+    <s>It's actually even easier as there's a Tool named "fbgrab" already installed on the TXT.</s>
+
+    Main feature implemented
+
 * Provide a (Windows)-Tool to set up the ftc-TXT-Firmware
     * Update the TXT Bootloader
     * Partition and format an SD-card and install a pre-built ftc-TXT-Firmware on it  
