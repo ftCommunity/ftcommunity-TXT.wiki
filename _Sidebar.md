@@ -9,7 +9,7 @@
 * [[Building the firmware]]
 * [[Configuring the microSD card]]
 * [[Using the TXT with the ftcommunity firmware]]
-* [[Updating the firmware with the latest changes from the repository]]
+* [[Updating the firmware]]
 
 **Tutorials**
 * [[Tutorial 1: The first app]]
