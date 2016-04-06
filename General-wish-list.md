@@ -26,6 +26,8 @@
 * Use the USB-Cam to update configuration
     * Let it recognize the QR-Code shown by Fritz!Boxes to setup the WiFi connection
     * Let it download the corresponding app for a model - the URL could be encoded in a QR-Code 
-    * Give models commands by showing them a QR-Code saying "turn right" or "move 1 meter"
+    * <s>Give models commands by showing them a QR-Code saying "turn right" or "move 1 meter"</s>
 
-    Buildroot has support for the [zbar](http://zbar.sourceforge.net/) which in turn seems to provide python bindings. So everything needed is there.
+    <s>Buildroot has support for the [zbar](http://zbar.sourceforge.net/) which in turn seems to provide python bindings. So everything needed is there.</s>
+
+    Basic QR code support and demo app implemented.
