@@ -65,3 +65,4 @@
 # ZBar bar and qr code scanner
 
 ![](zbardemo.png)
+![](zbardemo2.png)
