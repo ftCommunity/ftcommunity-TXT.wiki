@@ -21,19 +21,22 @@ Be aware that in this case the entire system will be rebuilt - which takes a whi
 Important: Start up the TXT-community-firmware.
 
 1. From a terminal on your build-system:  
+    Change to the directory with the local copy of the repository, then  
     Replace the root fs of the running TXT (yup, that's possible in this case...)  
-     ```cat output/images/rootfs.tar | ssh root@192.168.178.26 tar xvf - -C /```  
+ 
+    ```cd ~/ftcommunity-TXT``` (or wherever else it might be located; this is the path if you followed this tutorial)  
+    ```cat output/images/rootfs.tar | ssh root@192.168.178.26 tar xvf - -C /```  
     When prompted for the password: enter ```root```    
 
 1. On the TXT  
-    *eg. by logging on to the TXT via ssh from a termial on your build system:*  
+    *eg. by logging on to the TXT via ssh from another termial on your build system:*  
     ```ssh root@192.168.178.26```  
     1. Create a mount point (needs to be done only once)  
         ```mkdir /boot```  
     1. Mount the boot-partition of the SD-Card:  
         ```mount -t vfat /dev/mmcblk0p1 /boot```  
 
-1. From a terminal on your build-system:   
+1. From the terminal on your build-system:   
     Copy am335x-kno_txt.dtb and uImage to the boot-partition just mounted:  
     ```scp output/images/am335x-kno_txt.dtb root@192.168.178.26:/boot```    
     ```scp output/images/uImage root@192.168.178.26:/boot```  
