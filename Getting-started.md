@@ -40,7 +40,7 @@ The apps shown in the launcher are located here:
 * Short press: Close the current app and return to app launcher
 * Long press: Shut down the TXT
 
-# Tweaks
+# Tweaks & Know-how
 ## using the console to setup WiFi
 If you want to avoid typing the WPA-Key on the touch screen you can either use a USB-Keyboard or edit the config before inserting the SD-card:
 
@@ -54,5 +54,8 @@ The file /etc/wpa_supplicant.conf should look like this (for a WPA2 network):
     `    psk="YOUR_KEY_IN_PLAIN_TEXT"`  
 `}`  
 
+Another option is to just replace /etc/wpa_supplicant.conf (either on the TXT or in the rootfs.tar right after building or in your build environment)
 
-
+## FT-GUI-Hints 
+RoboPro-Programs can be downloaded to the TXT and run there without starting the FT-GUI! However, (currently) no output of the program will be shown even if you select the download mode. To see the output, start FT-GUI before downloading the program.  
+Attention: No display output will be shown in "Online Mode" of RoboPro - this is a problem of the FT-GUI itself and also appears on the unmodified TXT.
