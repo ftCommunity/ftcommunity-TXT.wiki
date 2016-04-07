@@ -56,3 +56,13 @@
 
 ![](colorange1.png)
 ![](colorange2.png)
+
+# Making screenshots with the web browser
+
+![](screenshot_web.jpg)
+
+
+# ZBar bar and qr code scanner
+
+![](zbardemo.png)
+![](zbardemo2.png)

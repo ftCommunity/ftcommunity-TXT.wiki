@@ -1,12 +1,14 @@
-* Add a "Screen Shot" feature to the web-Interface.
-    * add a corresponding button to the WebIF
+* <s>Add a "Screen Shot" feature to the web-Interface.</s>
+    * <s>add a corresponding button to the WebIF</s>
     * name screenshots by date, time and ideally currently running app (NetInfo_2016-03-22_13-44.png)
     * add a gallery page to the webIF
 
-    General infos on how to take a screenshot are available here (in German):  
-    https://forum.ftcommunity.de/viewtopic.php?f=8&t=2944&p=19591&hilit=screenshot#p19591
+    <s>General infos on how to take a screenshot are available here (in German):  
+    https://forum.ftcommunity.de/viewtopic.php?f=8&t=2944&p=19591&hilit=screenshot#p19591</s>
 
-    It's actually even easier as there's a Tool named "fbgrab" already installed on the TXT.
+    <s>It's actually even easier as there's a Tool named "fbgrab" already installed on the TXT.</s>
+
+    Main feature implemented
 
 * Provide a (Windows)-Tool to set up the ftc-TXT-Firmware
     * Update the TXT Bootloader
@@ -17,9 +19,15 @@
 * Establish an "app store" / repository for apps developed by users
     * could be accessible from the TXT-WebIF as an additional option to install new apps (in addition to the currently available file upload-option)
 
+    One simple approach would be to store a app-zips on github together with a file containing a small description of each. This would then read from the TXT and presented to the user for app selection. But before we need a significant amount of apps. An app store for 3 apps doesn't make much sense ...
+
 * Initialize USB-RNDIS-Gadget in a way that makes windows automatically install the correct default RNDIS driver. Cf. https://github.com/ftCommunity/ftcommunity-TXT/issues/8 for the discussion and see the reference to "solution 2" there 
 
 * Use the USB-Cam to update configuration
     * Let it recognize the QR-Code shown by Fritz!Boxes to setup the WiFi connection
     * Let it download the corresponding app for a model - the URL could be encoded in a QR-Code 
-    * What else?
+    * <s>Give models commands by showing them a QR-Code saying "turn right" or "move 1 meter"</s>
+
+    <s>Buildroot has support for the [zbar](http://zbar.sourceforge.net/) which in turn seems to provide python bindings. So everything needed is there.</s>
+
+    Basic QR code support and demo app implemented.

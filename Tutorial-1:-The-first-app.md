@@ -34,7 +34,7 @@ interface. We'll thus also use Qt. A minimal python application opening
 a TXT styled window looks like this:
 
 ```
-#! /usr/bin/env python
+#! /usr/bin/env python3
 # -*- coding: utf-8 -*-
 #
 import sys
