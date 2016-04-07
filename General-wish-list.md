@@ -31,3 +31,13 @@
     <s>Buildroot has support for the [zbar](http://zbar.sourceforge.net/) which in turn seems to provide python bindings. So everything needed is there.</s>
 
     Basic QR code support and demo app implemented.
+
+* Structure / Improve the appearance of the WebIF
+    * I would suggest 3 sections: "Apps on your TXT" / "Configure your TXT" / "Tools" / "Info"
+        * "Apps" could contain the present list + (un)-install options
+        * "Configure" could contain Bluetooth / WiFi / ... Setup
+        * "Tools" could contain the Screnshot-Tool [plus the gallery ;)] and something like RoboPro's Interface-Test-Dialog mirroring inputs and allowing switching of the outputs
+        * "Info" could display the License Texts, Version Information and the like
+    * WebIF could be AJAXed so it will be updated if an app is terminated on the TXT
+    * If an App is running and the Website of another app is opened: instead of just showing that another app is running so the current one cannot be started, also offer an option to terminate the currently running app and to start the selected app.
+    * The green backdrop indicating running apps currently ends at the border of the icon. Adding some more green padding around text and icon would make it look better imno
