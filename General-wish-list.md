@@ -40,4 +40,8 @@
         * "Info" could display the License Texts, Version Information and the like
     * WebIF could be AJAXed so it will be updated if an app is terminated on the TXT
     * If an App is running and the Website of another app is opened: instead of just showing that another app is running so the current one cannot be started, also offer an option to terminate the currently running app and to start the selected app.
-    * The green backdrop indicating running apps currently ends at the border of the icon. Adding some more green padding around text and icon would make it look better imno
+    * The green backdrop indicating running apps currently ends at the border of the icon. Adding some more green padding around text and icon would make it look better imho
+
+* Allow configuration of launcher
+    * individual sorting of apps (independently of name - so for example WeDo-Users could bring the corresponding app to the first page of the launcher) - I'm not sure yet how to implement this. My first idea was to add a "sort_criterion" entry to the manifest; however, individual reordering of the apps (manually or via WebIF) would then require writing to the manifest by the user/WebIF. This seems odd to me as the manifest is part of the program package and should imho not be used for configuration of the launcher. Separate "DB" to store the app-order?
+    * Allow selection of category to be shown after startup
