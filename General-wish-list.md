@@ -44,4 +44,4 @@
 
 * Allow configuration of launcher
     * individual sorting of apps (independently of name - so for example WeDo-Users could bring the corresponding app to the first page of the launcher) - I'm not sure yet how to implement this. My first idea was to add a "sort_criterion" entry to the manifest; however, individual reordering of the apps (manually or via WebIF) would then require writing to the manifest by the user/WebIF. This seems odd to me as the manifest is part of the program package and should imho not be used for configuration of the launcher. Separate "DB" to store the app-order?
-    * Allow selection of category to be shown after startup
+    * Allow selection/configuration of app-category to be shown on startup (instead of "All" as is currently the case)
