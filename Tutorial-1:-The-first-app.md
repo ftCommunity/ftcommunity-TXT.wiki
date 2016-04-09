@@ -68,7 +68,7 @@ describing the app.
 ```
 [app]
 name: Test
-cathegory: Tests
+category: Tests
 author: Joe Developer
 icon: icon.png
 desc: TXT app tutorial #1
@@ -92,7 +92,7 @@ The mandatory fields are name, icon, desc, exec and managed.
 
 Some optional fields are also used:
 
- * **cathegory** is used to group apps in the launcher
+ * **category** is used to group apps in the launcher
  * **author** gives information about the developer of this app
  * **url** can be used to link to a web page. This will then be
    acccesible through the TXTs web interface
