@@ -1,3 +1,4 @@
+# Tips & Tricks
 There are a few tips and tricks for the default firmware on the ft:c-Forum.
 To make them accessible more easily, the threads are listed below:
 
@@ -16,3 +17,11 @@ To make them accessible more easily, the threads are listed below:
 5. TXT-Tricks #5: Passwortloser Login   
     https://forum.ftcommunity.de/viewtopic.php?f=8&t=2950
 
+# Default IP-addresses
+
+* USB  
+    192.168.7.2
+* WLAN  
+    192.168.8.2
+* Bluetooth  
+    192.168.9.2
