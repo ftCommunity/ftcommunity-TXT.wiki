@@ -46,5 +46,8 @@
     * individual sorting of apps (independently of name - so for example WeDo-Users could bring the corresponding app to the first page of the launcher) - I'm not sure yet how to implement this. My first idea was to add a "sort_criterion" entry to the manifest; however, individual reordering of the apps (manually or via WebIF) would then require writing to the manifest by the user/WebIF. This seems odd to me as the manifest is part of the program package and should imho not be used for configuration of the launcher. Separate "DB" to store the app-order?
     * Allow selection/configuration of app-category to be shown on startup (instead of "All" as is currently the case)
 
+* Scratch, Snap or similar
+    * There are several web based graphical programming systems like SNAP! or Scratch. Running these on the TXT would allow to program and control the TXT from any device with a sufficiently powerful web browser.
+
 * App wish list
     * Simple interactive python app. A small text editor like app that allows the user to write a python program directly on the TXT (preferrably using a bluetooth keyboard) and which the user can then just run directly on the device by clicking on a "run" icon.
