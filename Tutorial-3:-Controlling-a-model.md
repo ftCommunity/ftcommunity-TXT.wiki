@@ -290,6 +290,8 @@ if __name__ == "__main__":
 
 With this app the lamp will change state whenever you press the button on screen or the physical button connected to input I1.
 
+![](tut3_img1.png)
+
 ## Running the app on a PC
 
 TXT apps can also be run on a PC as explained in [[Tutorial 2: Development]]. This is even possible with an app like this making use of the TXTs inputs and outputs. The ftrobopy module was actually written for this use case. All you need to do is to put the `ftcobopy.py` file to the same location where you placed the `TxtStyle.py` in the first Tutorial.
