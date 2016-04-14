@@ -96,6 +96,10 @@ Some optional fields are also used:
  * **author** gives information about the developer of this app
  * **url** can be used to link to a web page. This will then be
    acccesible through the TXTs web interface
+ * **set** optionally refers to the Fischertechnik set related to a model the app can be used for. E.g. `524328 ROBOTICS TXT Discovery Set`
+ * **model** optionally refers to the english model name from the set. E.g. `Pedestrian Light`
+
+The **set** and **model** entries are currently unused but may be used in the future to allow the user to find apps relating to a specific model he e.g. just built.
 
 Please save this file under the name [`manifest`](https://github.com/ftCommunity/ftcommunity-TXT/blob/master/board/fischertechnik/TXT/app_tutorial/part1/test/manifest)
 
