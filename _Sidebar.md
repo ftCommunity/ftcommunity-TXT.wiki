@@ -13,6 +13,7 @@
 **Tutorials**
 * [[Tutorial 1: The first app]]
 * [[Tutorial 2: Development]]
+* [[Tutorial 3: Controlling a model]]
 
 **Current Info**
 * [[Images]]
