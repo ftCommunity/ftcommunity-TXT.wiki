@@ -39,7 +39,7 @@ Before you can run the ftcommunity firmware, you will need to reconfigure the TX
 * Log on to the TXT via SSH (see above under “Get TXT’s root password”)
   * Username: root
   * Password: The TXT root password obtained above
-* Then, execute the following four commands (all beginning with fw_setenv and including the " at the end):
+* Then, execute the following four command (beginning with fw_setenv and including the " at the end):
 
 ```
 fw_setenv bootcmd "run sdboot;run nandboot"
