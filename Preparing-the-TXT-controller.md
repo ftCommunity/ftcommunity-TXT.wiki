@@ -29,4 +29,20 @@ Further details about enabling/ disabling root password display can be found on 
 
 ## Modify Boot-Options on TXT
 
-**Instructions removed to prevent children from bricking their toys**
+
+Before you can run the ftcommunity firmware, you will need to reconfigure the TXT to allow starting a firmware from the SD card. This needs to be done only once.
+
+**Attention: This is the only step where the TXT could be damaged, so be sure to execute the commands exactly as shown.**
+
+**Achtung: Dies ist der einzige Schritt, bei dem der TXT beschädigt werden kann. Bitte führen Sie die Kommandos exakt aus wie hier angegeben.**
+
+* Log on to the TXT via SSH (see above under “Get TXT’s root password”)
+  * Username: root
+  * Password: The TXT root password obtained above
+* Then, execute the following four commands (all beginning with fw_setenv and including the " at the end):
+
+```
+fw_setenv bootcmd "run sdboot;run nandboot"
+```
+
+Note: Compare the line carefully and do not execute this command until it matches exactly the line above. Changing 'bootcmd' with defective settings will brick your TXT and you will need to set up serial console access to the TXT to fix the boot loader configuration and make the TXT usable again.
