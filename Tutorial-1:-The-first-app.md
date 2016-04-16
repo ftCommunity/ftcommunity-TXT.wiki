@@ -75,9 +75,10 @@ desc: TXT app tutorial #1
 url: https://github.com/ftCommunity/ftcommunity-TXT/wiki/FTC-FW-App-Tutorial-1
 exec: test.py
 managed: yes
+uuid: 191fe5a6-313b-4083-af65-d1ad7fd6d281
 ```
 
-The mandatory fields are name, icon, desc, exec and managed. 
+The mandatory fields are name, icon, desc, exec, uuid and managed. 
 
  * **name** is the display name of the app as used e.g. in the
    launcher. It should be short enough to fit below the icon.
@@ -86,6 +87,9 @@ The mandatory fields are name, icon, desc, exec and managed.
    only used in the web interface
  * **exec** is the name of the executable. In this example it refers
    to our test.py python script.
+ * **uuid** is a unique id used to identify this app. You can generate
+   one for your app e.g. online with services like [this](https://www.famkruithof.net/uuid/uuidgen). All versions of your app must use the same uuid so
+   the system knows that all these are the same app.
  * **managed** is currently unused and should be set to yes. This tells
    the launcher that the app has a Qt GUI. In the future this will
    allow the launcher to support apps using a different GUI toolkit.
