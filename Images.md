@@ -61,8 +61,12 @@
 
 ![](screenshot_web.jpg)
 
-
 # ZBar bar and qr code scanner
 
 ![](zbardemo.png)
 ![](zbardemo2.png)
+
+# Using the RoboLT as expansion interface
+
+![](robolt1.png)
+![](robolt2.png)
