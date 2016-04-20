@@ -53,7 +53,7 @@ if __name__ == "__main__":
     FtcGuiApplication(sys.argv)
 ```
 
-Please save this file under the name [`test.py`](https://github.com/ftCommunity/ftcommunity-TXT/blob/master/board/fischertechnik/TXT/app_tutorial/part1/test/test.py)
+Please save this file under the name [`test.py`](https://raw.githubusercontent.com/ftCommunity/ftcommunity-apps/master/packages/app_tutorial_1/test.py)
 
 This app subclasses the TxtApplication class which was imported from
 TxtStyle. It creates a window labeled "Test", shows that window and
@@ -76,6 +76,8 @@ url: https://github.com/ftCommunity/ftcommunity-TXT/wiki/FTC-FW-App-Tutorial-1
 exec: test.py
 managed: yes
 uuid: 191fe5a6-313b-4083-af65-d1ad7fd6d281
+version: 1.0
+firmware: 0.9
 ```
 
 The mandatory fields are name, icon, desc, exec, uuid and managed. 
@@ -88,11 +90,12 @@ The mandatory fields are name, icon, desc, exec, uuid and managed.
  * **exec** is the name of the executable. In this example it refers
    to our test.py python script.
  * **uuid** is a unique id used to identify this app. You can generate
-   one for your app e.g. online with services like [this](https://www.famkruithof.net/uuid/uuidgen). All versions of your app must use the same uuid so
-   the system knows that all these are the same app.
+   one for your app e.g. online with services like [this](https://www.famkruithof.net/uuid/uuidgen). The uuid identifies an app, so all versions of an app must use the same uuid. The uuid is also used to generate the apps unique directory on the TXT.
  * **managed** is currently unused and should be set to yes. This tells
    the launcher that the app has a Qt GUI. In the future this will
    allow the launcher to support apps using a different GUI toolkit.
+ * **version** is the current version number of this app.
+ * **firmware** is the firmware version number this app has been tested for. Currently only 0.9 exists. Later this will allow ranges like 0.9-1.1
 
 Some optional fields are also used:
 
@@ -105,18 +108,18 @@ Some optional fields are also used:
 
 The **set** and **model** entries are currently unused but may be used in the future to allow the user to find apps relating to a specific model he e.g. just built.
 
-Please save this file under the name [`manifest`](https://github.com/ftCommunity/ftcommunity-TXT/blob/master/board/fischertechnik/TXT/app_tutorial/part1/test/manifest)
+Please save this file under the name [`manifest`](https://raw.githubusercontent.com/ftCommunity/ftcommunity-apps/master/packages/app_tutorial_1/manifest)
 
 # The icon
 
 The icon can be any file in JPG or PNG format. It should be 64x64 pixels in
 size. 
 
-![icon.png](https://raw.githubusercontent.com/ftCommunity/ftcommunity-TXT/master/board/fischertechnik/TXT/app_tutorial/part1/test/icon.png)
+![icon.png](https://raw.githubusercontent.com/ftCommunity/ftcommunity-apps/master/packages/app_tutorial_1/icon.png)
 
-An example file can be found at [here](https://github.com/ftCommunity/ftcommunity-TXT/blob/master/board/fischertechnik/TXT/app_tutorial/part1/test/icon.png).
+An example file can be found at [here](https://raw.githubusercontent.com/ftCommunity/ftcommunity-apps/master/packages/app_tutorial_1/icon.png)
 
-This icon has been created using the [Inkscape](https://inkscape.org/) but most other paint programs will also do. The inkscape SVG file for this icon is also available [here](https://github.com/ftCommunity/ftcommunity-TXT/blob/master/board/fischertechnik/TXT/app_tutorial/part1/test/icon.svg)
+This icon has been created using the [Inkscape](https://inkscape.org/) but most other paint programs will also do. The inkscape SVG file for this icon is also available [here](https://raw.githubusercontent.com/ftCommunity/ftcommunity-apps/master/packages/app_tutorial_1/icon.svg)
 
 # Package it up
 
@@ -130,9 +133,7 @@ To get these installed on the TXT they'll need to be put into a ZIP
 archive. Any program like WinZIP should work. All three files should be
 in the toplevel of the ZIP and not e.g. in some subfolder.
 
-A prepared archive of our little demo app is also [available](https://github.com/ftCommunity/ftcommunity-TXT/raw/master/board/fischertechnik/TXT/app_tutorial/part1/test.zip).
-
-Hint: Choose a unique name for the archive (`test.zip` actually is a bad name) as this is the name your app is stored under on the TXT internally. Apps with the same archive name are considered to be the same app and e.g. installing a different `test.zip` will overwrite our little demo. E.g. `user_jon_doe_tutorial_1_test.zip` would be a good choice. The app name stored inside the `manifest` on the other hand does not need to be unique and it must actually be short enough to fit under the icon. It doesn't hurt if two apps use the same app name although it may confuse users. In that case at least the icon should be different.
+A prepared archive of our little demo app is also [available](https://github.com/ftCommunity/ftcommunity-apps/raw/master/packages/app_tutorial_1.zip)
 
 # Upload it to the TXT
 

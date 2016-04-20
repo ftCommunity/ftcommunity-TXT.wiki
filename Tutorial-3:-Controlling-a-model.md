@@ -5,7 +5,7 @@
 The previous tutorials have show how to get started with an app ([[Tutorial 1: The first app]]) and how to ease development
 ([[Tutorial 2: Development]]). This part will show how to interact with a model.
 
-The code for this tutorial can be found in the [repository](https://github.com/ftCommunity/ftcommunity-TXT/tree/master/board/fischertechnik/TXT/app_tutorial/part3/tut3).
+The code for this tutorial can be found in the [apps repository](https://github.com/ftCommunity/ftcommunity-apps/tree/master/packages/app_tutorial_3).
 
 ### Including the necessary libraries
 
