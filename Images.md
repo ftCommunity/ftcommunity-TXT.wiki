@@ -75,3 +75,7 @@
 
 ![](pinball1.png)
 ![](pinball2.png)
+
+# Text mode
+
+![](textmode.png)
