@@ -16,8 +16,8 @@
          Include option to restore SD-card to default (one partition, FAT32/vFAT-Formatted)
     * Pre-configure the TXT for use in the local WiFi-Network
 
-* <s>Establish an "app store" / repository for apps developed by users
-    * could be accessible from the TXT-WebIF as an additional option to install new apps (in addition to the currently available file upload-option)</s> done
+* <s>Establish an "app store" / repository for apps developed by users</s> done
+    * could be accessible from the TXT-WebIF as an additional option to install new apps (in addition to the currently available file upload-option)
     * <s>An initial approach would be to store the app-zips on github together with one file containing a small description of each. This would then read from the TXT and presented to the user for app selection. But before we need a significant amount of apps. An app store for 3 apps doesn't make much sense ...</s> done
     * Per set/model selection would be great so you could easily find and install app matching your current model. E.g. an app tagged with "516186;Pinball" would show up if you've built the Pinball from the "ROBO TX ElectroPneumatic" set. 
 
