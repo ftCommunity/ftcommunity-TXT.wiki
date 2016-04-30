@@ -16,10 +16,10 @@
          Include option to restore SD-card to default (one partition, FAT32/vFAT-Formatted)
     * Pre-configure the TXT for use in the local WiFi-Network
 
-* Establish an "app store" / repository for apps developed by users
-    * could be accessible from the TXT-WebIF as an additional option to install new apps (in addition to the currently available file upload-option)
-    * An initial approach would be to store the app-zips on github together with one file containing a small description of each. This would then read from the TXT and presented to the user for app selection. But before we need a significant amount of apps. An app store for 3 apps doesn't make much sense ...
-    * Per set/model selection would be great so you could easily find and install app matching your current model. E.g. an app tagged with "516186;Pinball" would show up if you've built the Pinball from the "ROBO TX ElectroPneumatic" set.
+* <s>Establish an "app store" / repository for apps developed by users
+    * could be accessible from the TXT-WebIF as an additional option to install new apps (in addition to the currently available file upload-option)</s> done
+    * <s>An initial approach would be to store the app-zips on github together with one file containing a small description of each. This would then read from the TXT and presented to the user for app selection. But before we need a significant amount of apps. An app store for 3 apps doesn't make much sense ...</s> done
+    * Per set/model selection would be great so you could easily find and install app matching your current model. E.g. an app tagged with "516186;Pinball" would show up if you've built the Pinball from the "ROBO TX ElectroPneumatic" set. 
 
 * Initialize USB-RNDIS-Gadget in a way that makes windows automatically install the correct default RNDIS driver. Cf. https://github.com/ftCommunity/ftcommunity-TXT/issues/8 for the discussion and see the reference to "solution 2" there 
 
