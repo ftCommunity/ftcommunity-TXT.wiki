@@ -79,3 +79,8 @@
 # Text mode
 
 ![](textmode.png)
+
+# Appstore
+
+![](appstore1.png)
+![](appstore2.png)
