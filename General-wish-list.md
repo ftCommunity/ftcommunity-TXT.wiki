@@ -20,6 +20,7 @@
     * could be accessible from the TXT-WebIF as an additional option to install new apps (in addition to the currently available file upload-option)
     * <s>An initial approach would be to store the app-zips on github together with one file containing a small description of each. This would then read from the TXT and presented to the user for app selection. But before we need a significant amount of apps. An app store for 3 apps doesn't make much sense ...</s> done
     * Per set/model selection would be great so you could easily find and install app matching your current model. E.g. an app tagged with "516186;Pinball" would show up if you've built the Pinball from the "ROBO TX ElectroPneumatic" set. 
+    * Change the order of information displayed in the app-info-pages: Description should go first, then the author, then the category, then the rest. 
 
 * Initialize USB-RNDIS-Gadget in a way that makes windows automatically install the correct default RNDIS driver. Cf. https://github.com/ftCommunity/ftcommunity-TXT/issues/8 for the discussion and see the reference to "solution 2" there 
 
@@ -45,6 +46,10 @@
 * Allow configuration of launcher
     * individual sorting of apps (independently of name - so for example WeDo-Users could bring the corresponding app to the first page of the launcher) - I'm not sure yet how to implement this. My first idea was to add a "sort_criterion" entry to the manifest; however, individual reordering of the apps (manually or via WebIF) would then require writing to the manifest by the user/WebIF. This seems odd to me as the manifest is part of the program package and should imho not be used for configuration of the launcher. Separate "DB" to store the app-order?
     * Allow selection/configuration of app-category to be shown on startup (instead of "All" as is currently the case)
+
+* Prepare for growing population of apps
+    * What happens if the list of categories is longer than the screen in the launcher?
+    * How can the app store be structured if there are (many) more apps? There should be an option to sort and slect apps by category, maybe even a search option
 
 * Scratch, Snap or similar
     * There are several web based graphical programming systems like SNAP! or Scratch. Running these on the TXT would allow to program and control the TXT from any device with a sufficiently powerful web browser.
