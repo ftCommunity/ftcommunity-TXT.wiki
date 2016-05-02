@@ -20,7 +20,7 @@ Be aware that in this case the entire system will be rebuilt - which takes a whi
 
 Important: Start up the TXT-community-firmware.
 
-For the Update-Paths on Linux you need to set a root password first. See here [[TXT password policy]] how to do that.
+For the Update-Paths on Linux you need to set a root password first. See here [[TXT-password-policy#enabeling-the-root-user]] how to do that.
 
 ## For the Simple Layout (=plain FAT32-formatted SD-Card)
 
