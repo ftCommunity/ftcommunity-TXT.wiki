@@ -25,6 +25,6 @@
 
 **Users' Corner**
 * [[Getting started]]
-* [[TXT-password-policy]]
+* [[TXT password policy]]
 * [[Tricks for the factory firmware]]
 
