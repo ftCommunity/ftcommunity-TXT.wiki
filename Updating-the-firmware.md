@@ -16,34 +16,55 @@ before continuing with
 Be aware that in this case the entire system will be rebuilt - which takes a while (for orientaion: ~4hrs on my 2nd generation Intel Core i5 mobile with 2.5 GHz using Ubuntu in a VirtualBox environment)
 
 # Transfering the build output to the SD-Card    
-... without removing the card from the TXT!
- 
+... without removing the card from the TXT by replacing the system while it's running!(yup, that's possible in this case...) 
+
 Important: Start up the TXT-community-firmware.
 
-1. From a terminal on your build-system:  
-    Change to the directory with the local copy of the repository, then  
-    Replace the root fs of the running TXT (yup, that's possible in this case...)  
- 
-    ```cd ~/ftcommunity-TXT``` (or wherever else it might be located; this is the path if you followed this tutorial)  
-    ```cat output/images/rootfs.tar | ssh root@192.168.178.26 tar xvf - -C /```  
-    When prompted for the password: enter ```root```    
+For the Update-Paths on Linux you need to set a root password first. See here [[TXT password policy]] how to do that.
+
+## For the Simple Layout (=plain FAT32-formatted SD-Card)
+
+### Using Windows
+Remove the SD-Card from the TXT, place it in a Card-Reader accessible from windows and replace the following three files with the latest version:
+- uImage
+- am335x-kno_txt.dtb
+- rootfs.img
+
+### Using Linux 
+(and without removing the SD-Card - of course you can use the windows way on Linux as well)
+
+From a linux system, on the console with the working directory being the ftcommunity-TXT-repository (in the examples used in the wiki: ~/ftcommunity-TXT); and provided 192.168.7.2 is the IP of your TXT:
+
+```ssh root@192.168.7.2 mv /media/sdcard/root.img /media/sdcard/root.old```  
+```scp output/images/uImage output/images/am335x-kno_txt.dtb output/images/rootfs.img root@192.168.7.2:/media/sdcard```  
+
+Now, reboot the TXT. Be sure to shut it down by pressing the blue power button until "Shutting down..." is shown in the display. Release the button when you see the text, otherwise it will be turned off the hard way a few seconds later.
+
+## For the Advanced Layout (=partitioned SD-Card)
+Adapt the IP (192.168.7.2) to the IP of your TXT  
 
 1. On the TXT  
     *eg. by logging on to the TXT via ssh from another termial on your build system:*  
-    ```ssh root@192.168.178.26```  
+    ```ssh root@192.168.7.2```  
     1. Create a mount point (needs to be done only once)  
         ```mkdir /boot```  
     1. Mount the boot-partition of the SD-Card:  
         ```mount -t vfat /dev/mmcblk0p1 /boot```  
 
-1. From the terminal on your build-system:   
+1. From a terminal on your build-system:   
+    Change to the directory with the local copy of the repository on your Linux build system.
+    ```cd ~/ftcommunity-TXT``` (or wherever else it might be located; this is the path if you followed this tutorial)  
     Copy am335x-kno_txt.dtb and uImage to the boot-partition just mounted:  
-    ```scp output/images/am335x-kno_txt.dtb root@192.168.178.26:/boot```    
-    ```scp output/images/uImage root@192.168.178.26:/boot```  
+    ```scp output/images/uImage output/images/am335x-kno_txt.dtb root@192.168.7.2:/boot```  
 
 1. On the TXT  
     Unmount the boot-partition:  
     ```umount /boot```  
+    ```exit``` (to log out)  
 
-1. Restart the TXT with a long-press on the button  
+1. From a terminal on your build-system:  
+    ```cat output/images/rootfs.tar | ssh root@192.168.7.2 tar xvf - -C /```  
+    (as of today (May 2nd, 2016) this step will overwrite the files containing the passwords for the user accounts. So the password for the user 'ftc' will be blank again and 'root' will be disabled - you have to set the passwords again).
+
+1. Now, reboot the TXT. Be sure to shut it down by pressing the blue power button until "Shutting down..." is shown in the display. Release the button when you see the text, otherwise it will be turned off the hard way a few seconds later.
 
