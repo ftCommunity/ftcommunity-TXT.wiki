@@ -1,11 +1,36 @@
+# Overview
+As of May 2nd, 2016, two options are available to install the TXT-Community-Firmware on the SD-card. We call them _Simple Layout_ and _Advanced Layout_.
+
+- The Simple Layout 
+    - can easily be set up by just copying three files to any SD-Card as it is shipped from the factory; i.e. having one big partition formatted with the FAT32 fileystem.
+    - All data written when using the community-Firmware (apps, configuration, ...) is stored in separate folders on the card and can easily be accessed on Windows (and basically any other major OS with access to a SD-Card-Reader).
+    - Potential disadvantages of the *Simple Layout* are (apparently) that it is a little slower (I didn't notice, to be honest) and that it is less robust regarding hard power-offs (i.e. just unplugging instead of shutting down using a longer push of the power-button)
+
+- The Advanced Layout 
+    - uses two partitions on the SD-Card (which need some effort to create)
+    - doesn't store all configuration on the easily accessible FAT-portion of the SD-card
+    - is more robust against sudden power losses
+ 
+**If you are uncertain what to choose: Pick the Simple Layout.**  
+Hint: Please make sure to always shut down the TXT using the blue button by pressing it until the text "Shutting down..." is shown in the display. If you just cut the power, the community-firmware files might get corrupted. Although this will never hurt the default Fischertechnik firmware, the community-firmware might not boot anymore until you reinstall it. 
+
+## "Simple Layout" of SD-card
+Just copy the following three files to the SD-Card:  
+- uImage
+- am335x-kno_txt.dtb
+- rootfs.img
+
+Now put the 
+
+## "Advanced Layout" of SD-card
 Overview: You need an empty micro SD card for the ftcommunity firmware. Create two partitions on the SD card. The first partition should be about 20-40 MB in size and must be formatted as FAT, the second partition can use the rest of the available space on the SD card and must be formatted as ext4.
 
 For these steps, you have to make the microSD-Card accessible in the virtual machine. When using VirtualBox this can be done in the menu of the VirtualBox window: “Devices” -> “USB” -> Name of your USB-Cardreader. The SD-card will then be made available on the guest system.
 
-## Partitioning the microSD-Card
+### Partitioning the microSD-Card
 First, you need to find out the device name of the SD card after it was recognized by your linux system. (Note: We’re looking for the device name here, not the mountpoint. The device name usually begins with /dev. On a physical system the card could be accessed via /dev/sdf, on other systems it might be /dev/mmcblk0
 
-### Finding the device name and getting the device ready
+#### Finding the device name and getting the device ready
 If – as on current Versions of Ubuntu – the partition(s) on the SD-card are mounted automatically after the card is recognized, try the command  
 ``````````mount  ``````````  
 to list all mountpoints and device names. At the bottom of the list you should find the entry for the SD-card, beginning with the device name.
@@ -23,7 +48,7 @@ To double-check (and if ``````````mount `````````` doesn't show an entry for you
 to show a list of block devices - you can try to identify your SD-card by its size.
 The device name we're looking for is the one on the top level without any lines infront of it.
 
-### Structuring the card as required
+#### Structuring the card as required
 **Attention: The following steps will erase all data on the device /dev/sdf. So make sure you really got the right device.**  
 *Note: In the below commands 'parted' uses the switch 'ext2' while mkfs refers to 'ext4'. This is correct: parted uses the switch ext2 to create a partition for (any) ext-based filesystem, the actual formatting with the desired ext4 is done by mkfs.ext4.*
 
@@ -39,7 +64,7 @@ The device name we're looking for is the one on the top level without any lines 
 
 ``````````sudo mkfs.ext4 -L ROOT /dev/sdf2``````````
 
-## Copying the files to the microSD-Card
+### Copying the files to the microSD-Card
 Now, copy the files output/images/uImage and output/images/am335x-kno_txt.dtb to the first partition (note the 1 appended to the device name) of the SD card: 
  
 ``````````sudo mount /dev/sdf1 /mnt``````````
