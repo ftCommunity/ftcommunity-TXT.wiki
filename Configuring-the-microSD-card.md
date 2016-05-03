@@ -20,7 +20,7 @@ Just copy the following three files to the SD-Card:
 - am335x-kno_txt.dtb
 - rootfs.img
 
-Now put the 
+Now put the SD card into your TXT and switch it on.
 
 ## "Advanced Layout" of SD-card
 Overview: You need an empty micro SD card for the ftcommunity firmware. Create two partitions on the SD card. The first partition should be about 20-40 MB in size and must be formatted as FAT, the second partition can use the rest of the available space on the SD card and must be formatted as ext4.
