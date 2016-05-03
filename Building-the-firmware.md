@@ -1,4 +1,7 @@
+Usually you don't need to build the firmware yourself. Instead you probably just want to download pre-built [releases](https://github.com/ftCommunity/ftcommunity-TXT/releases).
+
 ## Setting up a build system
+
 ### Basic Linux/VirtualBox setup
 You now need some sort of Linux system to run the build process. 
 
