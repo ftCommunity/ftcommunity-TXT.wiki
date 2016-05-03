@@ -2,20 +2,23 @@
 As of May 2nd, 2016, two options are available to install the TXT-Community-Firmware on the SD-card. We call them _Simple Layout_ and _Advanced Layout_.
 
 - The Simple Layout 
-    - can easily be set up by just copying three files to any SD-Card as it is shipped from the factory; i.e. having one big partition formatted with the FAT32 fileystem.
-    - All data written when using the community-Firmware (apps, configuration, ...) is stored in separate folders on the card and can easily be accessed on Windows (and basically any other major OS with access to a SD-Card-Reader).
+    - can easily be set up by just copying three files to any SD card as it is shipped from the factory; i.e. having one big partition formatted with the FAT32 file system.
+    - All data written when using the community-Firmware (apps, configuration, ...) is stored in separate folders on the card and can easily be accessed on Windows (and basically any other major OS with access to a SD card reader).
     - Potential disadvantages of the *Simple Layout* are (apparently) that it is a little slower (I didn't notice, to be honest) and that it is less robust regarding hard power-offs (i.e. just unplugging instead of shutting down using a longer push of the power-button)
 
 - The Advanced Layout 
-    - uses two partitions on the SD-Card (which need some effort to create)
-    - doesn't store all configuration on the easily accessible FAT-portion of the SD-card
+    - uses two partitions on the SD card (which need some effort to create)
+    - doesn't store all configuration on the easily accessible FAT-portion of the SD card
     - is more robust against sudden power losses
  
 **If you are uncertain what to choose: Pick the Simple Layout.**  
 Hint: Please make sure to always shut down the TXT using the blue button by pressing it until the text "Shutting down..." is shown in the display. If you just cut the power, the community-firmware files might get corrupted. Although this will never hurt the default Fischertechnik firmware, the community-firmware might not boot anymore until you reinstall it. 
 
-## "Simple Layout" of SD-card
-Just copy the following three files to the SD-Card:  
+## "Simple Layout" of SD card
+
+Download the [zip file of the latest release](https://github.com/ftCommunity/ftcommunity-TXT/releases). At the time of writing this is [ftcommunity-txt-0.9.zip](https://github.com/ftCommunity/ftcommunity-TXT/releases/download/v0.9/ftcommunity-txt-0.9.zip).
+
+Unzip the contents to an empty micro SD card. Afterwards the following three files should be on the card:  
 - uImage
 - am335x-kno_txt.dtb
 - rootfs.img
@@ -25,15 +28,15 @@ Now put the SD card into your TXT and switch it on.
 ## "Advanced Layout" of SD-card
 Overview: You need an empty micro SD card for the ftcommunity firmware. Create two partitions on the SD card. The first partition should be about 20-40 MB in size and must be formatted as FAT, the second partition can use the rest of the available space on the SD card and must be formatted as ext4.
 
-For these steps, you have to make the microSD-Card accessible in the virtual machine. When using VirtualBox this can be done in the menu of the VirtualBox window: “Devices” -> “USB” -> Name of your USB-Cardreader. The SD-card will then be made available on the guest system.
+For these steps, you have to make the micro SD card accessible in the virtual machine. When using VirtualBox this can be done in the menu of the VirtualBox window: “Devices” -> “USB” -> Name of your USB-Cardreader. The SD-card will then be made available on the guest system.
 
-### Partitioning the microSD-Card
-First, you need to find out the device name of the SD card after it was recognized by your linux system. (Note: We’re looking for the device name here, not the mountpoint. The device name usually begins with /dev. On a physical system the card could be accessed via /dev/sdf, on other systems it might be /dev/mmcblk0
+### Partitioning the micro SD card
+First, you need to find out the device name of the SD card after it was recognized by your linux system. (Note: We’re looking for the device name here, not the mount point. The device name usually begins with /dev. On a physical system the card could be accessed via /dev/sdf, on other systems it might be /dev/mmcblk0
 
 #### Finding the device name and getting the device ready
-If – as on current Versions of Ubuntu – the partition(s) on the SD-card are mounted automatically after the card is recognized, try the command  
+If – as on current Versions of Ubuntu – the partition(s) on the SD card are mounted automatically after the card is recognized, try the command  
 ``````````mount  ``````````  
-to list all mountpoints and device names. At the bottom of the list you should find the entry for the SD-card, beginning with the device name.
+to list all mount points and device names. At the bottom of the list you should find the entry for the SD card, beginning with the device name.
 
 For the next steps, you have to unmount it first:  
 ``````````umount /your/mountpoint``````````
@@ -64,19 +67,19 @@ The device name we're looking for is the one on the top level without any lines 
 
 ``````````sudo mkfs.ext4 -L ROOT /dev/sdf2``````````
 
-### Copying the files to the microSD-Card
-Now, copy the files output/images/uImage and output/images/am335x-kno_txt.dtb to the first partition (note the 1 appended to the device name) of the SD card: 
+### Copying the files to the micro SD card
+Now, copy the files Image and am335x-kno_txt.dtb from the [latest zip file](https://github.com/ftCommunity/ftcommunity-TXT/releases) to the first partition (note the 1 appended to the device name) of the SD card: 
  
 ``````````sudo mount /dev/sdf1 /mnt``````````
 
-``````````sudo cp output/images/uImage output/images/am335x-kno_txt.dtb /mnt/``````````
+``````````sudo cp uImage am335x-kno_txt.dtb /mnt/``````````
 
 ``````````sudo umount /mnt``````````
 
-Finally, unpack output/images/rootfs.tar to the second partition (note the 2 appended to the device name) on the SD card:
+Finally, unpack the latest rootfs-X.X.tar.bz2 from the [releases](https://github.com/ftCommunity/ftcommunity-TXT/releases) to the second partition (note the 2 appended to the device name) on the SD card:
 
 ``````````sudo mount /dev/sdf2 /mnt``````````
 
-``````````sudo tar xvf output/images/rootfs.tar -C /mnt/``````````
+``````````sudo tar xvf rootfs-0.9.tar.bz2 -C /mnt/``````````
 
 ``````````sudo umount /mnt``````````
