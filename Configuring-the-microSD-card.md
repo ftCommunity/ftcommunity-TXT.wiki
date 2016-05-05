@@ -16,7 +16,7 @@ Hint: Please make sure to always shut down the TXT using the blue button by pres
 
 ## "Simple Layout" of SD card
 
-Download the [zip file of the latest release](https://github.com/ftCommunity/ftcommunity-TXT/releases). At the time of writing this is [ftcommunity-txt-0.9.zip](https://github.com/ftCommunity/ftcommunity-TXT/releases/download/v0.9/ftcommunity-txt-0.9.zip).
+Download the [zip file of the latest release](https://github.com/ftCommunity/ftcommunity-TXT/releases/latest). At the time of writing this is [ftcommunity-txt-0.9.zip](https://github.com/ftCommunity/ftcommunity-TXT/releases/download/v0.9/ftcommunity-txt-0.9.zip).
 
 Unzip the contents to an empty micro SD card. Afterwards the following three files should be on the card:  
 - uImage
