@@ -74,7 +74,7 @@
 The USB powered RoboLT needs a 2 ohms resistor in the VUSB line
 to limit the current to acceptable values for the TXT. 
 
-![](robolt_rst.png)
+![](robolt_rst.jpg)
 
 # Pinball app
 
