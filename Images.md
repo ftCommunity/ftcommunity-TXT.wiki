@@ -93,3 +93,7 @@ to limit the current to acceptable values for the TXT.
 # Rubiks Cube solver
 
 ![](cube1.png)
+
+# TX-Pi
+
+![](tx-pi.jpg)
