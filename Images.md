@@ -94,6 +94,7 @@ to limit the current to acceptable values for the TXT.
 
 ![](cube1.png)
 
-# TX-Pi
+# TX-Pi, HiRez GUI tests
 
 ![](tx-pi.jpg)
+![](hi_lo_rez.jpg)
