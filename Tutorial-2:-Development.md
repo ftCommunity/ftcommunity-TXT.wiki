@@ -59,7 +59,7 @@ export PYTHONPATH=/tmp/mytxtenv
 ```
 to tell python about it.
 
-Please make sure you have made your pythom program executable like this:
+Please make sure you have made your python program executable like this:
 
 ```
 $ chmod +x test.py
@@ -79,6 +79,32 @@ You might notice that the Apps don't look 100% the same. One reason is a differe
 
 Small font rendering differences on TXT (left) and PC (right)
 
-### Using a Windows PC
+### Using a Windows PC (by LK)
 
-This hasn't been tested yet but it should be possible using the [Windows version of PyQt](http://www.pythonschool.net/pyqt/installing-pyqt-on-windows/). Please update these instructions if you have tested this.
+On all Versions which python supports is it possible to develop and test applications for the 
+TXT.
+
+At first you need a python version, which is ok with the PyQt Version: For this you need to check first which Python version you need. Look at: https://www.riverbankcomputing.com/software/pyqt/download, there is a part which 
+is called „Binary Packages“ go there and downloads one version (64bit/32bit) for every download look for the Python version.
+
+**Example:**
+If your download name is: `PyQt4-4.11.4-gpl-Py3.4-Qt4.8.7-x64.exe`:
+Do you get PyQt version 4-4.11.4 or Qt version 4.8.7
+You need Python version 3.4 (Note: every other Python version can go, but maybe not 
+correct)
+
+Your version is a 64bit version.
+Now download (https://www.python.org/download/releases/3.4.3/) and install the Python 
+version which you found before.
+Now you can go through the installer.
+Now you should be able to start PyQt Programs!
+
+Before you can start developing you Programs you must first download one file and one 
+directory. Go for it at https://github.com/ftCommunity/ftcommunity-TXT/tree/master/board/fischertechnik/TXT/rootfs/opt/ftc and download the themes folder and next to the `TxtStyle.py` file. Copy it into your Path in which your Python program is.
+
+Like on Linux the Window don’t looks like at the TXT. Why can you read in the end of the 
+Linux contribution. But to show you how it looks on Windows here is it:
+
+![Running on a Windows PC](tut2_img3.png)
+
+(Tipp: It’s normal that the TxtStyle modul says: “('Unable to connect to launcher:’ ConnectionRefusedError (10061, 'Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte', None, 10061, None))”, and think on it your PC is normaly really faster than the TXT!)
