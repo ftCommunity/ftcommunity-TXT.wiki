@@ -98,3 +98,11 @@ to limit the current to acceptable values for the TXT.
 
 ![](tx-pi.jpg)
 ![](hi_lo_rez.jpg)
+
+# 3D Printer
+
+![Object selector](3dprt_1.png)
+![Print dialog](3dprt_2.png)
+![Manual control](3dprt_3.png)
+
+
