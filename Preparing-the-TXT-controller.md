@@ -10,7 +10,9 @@ Direct download (ca. 222 MB) via http://www.fischertechnik.de/ResourceImage.aspx
 ## Enable booting from micro SD card
 
 ### Using ROBOPro 4.2.4 or later
-As of ROBOPro 4.2.4, booting from SD card can be enabled by following the instructions from Fischertechnik in http://www.fischertechnik.de/PortalData/1/Resources/downloads/documents/Freischaltung_des_Bootloaders_deutsch.pdf (in German). 
+As of ROBOPro 4.2.4, booting from SD card can be enabled by following the instructions from Fischertechnik in 
+* http://www.fischertechnik.de/en/PortalData/1/Resources/downloads/documents/Activation_Bootloaders_english.pdf (English)
+* http://www.fischertechnik.de/PortalData/1/Resources/downloads/documents/Freischaltung_des_Bootloaders_deutsch.pdf (German). 
 
 Summary:
 
