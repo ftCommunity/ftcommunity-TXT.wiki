@@ -1,4 +1,4 @@
-# Passwords and root access on the TXT
+# Useres, passwords and root access on the TXT
 
 ## Out-of-box status of user accounts
 By default, the ftcommunity-TXT comes with two relevant users with the user names 'ftc' and 'root'. (A third user - 'ROBOPro' is only included for compatibility reasons and of no further relevance here.)
