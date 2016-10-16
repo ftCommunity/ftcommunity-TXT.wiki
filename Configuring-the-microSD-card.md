@@ -1,3 +1,11 @@
+# Before you start
+
+... you need a micro SD card. 
+
+The size of the SD card is not that important, anything from 1 GB upward will do fine for the TXT-Community-Firmware. The firmware itself needs less than 100MB at the moment, any extra space can be used for your programs and/or data. Very big SD cards (64GB and upward) may be problematic if they are formatted with a different file system than plain old FAT32 (e.g. XFAT or NTFS), because the TXT bootloader can only boot from a FAT32 file system. 
+
+SD card speed is a little bit more important. A very slow SD card can slow down the TXT-Community-Firmware noticeably, especially when the "Simple Layout" is used for installation. If you have to choose between SD card size and speed, go for speed.
+
 # Overview
 As of May 2nd, 2016, two options are available to install the TXT-Community-Firmware on the SD-card. We call them _Simple Layout_ and _Advanced Layout_.
 
