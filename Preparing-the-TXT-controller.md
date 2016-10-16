@@ -3,7 +3,7 @@ The first step should be to update the official firmware to the latest version. 
 
 The latest Version of ROBOPro is available on the fischertechnik website under “Downloads” -> “Robotics (Software und mehr)” -> Section "ROBO Pro Software" (http://www.fischertechnik.de/home/downloads/Computing.aspx).
 
-The latest version available on March 23, 2016 was Version 4.2.3. 
+The latest version available on October 14, 2016 was Version 4.2.4. 
 
 Direct download (ca. 214 MB) via http://www.fischertechnik.de/ResourceImage.aspx?raid=9232.
 
