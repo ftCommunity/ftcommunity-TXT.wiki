@@ -1,9 +1,26 @@
+## Users
+
+### QuickStart
+* [[[DE] Anleitung: Einrichtung der ftcommunity-TXT-Firmware]]
+* [[[EN] Tutorial: Setting up the ftcommunity-TXT-Firmware]]
+
+### Tutorials for App-development
+* [[Tutorial 1: The first app]]
+* [[Tutorial 2: Development]]
+* [[Tutorial 3: Controlling a model]]
+
+### Users' Corner
+* [[Images of the TXT, UI and Apps |Images]]
+* [[TXT users and password policy]]
+* [[Tricks for the factory firmware]]
+
+
+## TXT programmers & power users
 **Contributors**
-* [[General wish-list]]
 * [[How to contribute]]
+* [[General wish-list]]
+* [[UI-Concept]]
 
-
-**[[How to: [DE] Installation Community Firmware]]**
 
 **[[How to: Build and install ft:c-TXT firmware from scratch]]**
 * [[Prerequisites]]
@@ -13,21 +30,7 @@
 * [[Using the TXT with the ftcommunity firmware]]
 * [[Updating the firmware]]
 
-**Tutorials**
-* [[Tutorial 1: The first app]]
-* [[Tutorial 2: Development]]
-* [[Tutorial 3: Controlling a model]]
 
-**Current Info**
-* [[Images]]
+**Developer's Tools**
 * [[Serial Console]]
-
-**Developer's Corner**
-* [[UI-Concept]]
 * [[Startup-Logs for Debugging]]
-
-**Users' Corner**
-* [[Getting started]]
-* [[TXT users and password policy]]
-* [[Tricks for the factory firmware]]
-
