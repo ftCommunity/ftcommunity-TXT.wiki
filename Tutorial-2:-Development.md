@@ -10,10 +10,10 @@ During development usually only single files are being changed and it's not nece
 With a command line SSH client the `test.py` from tutorial 1 can be updated like this if the IP address of your TXT is 192.168.0.12 (use the TXTs netinfo app to find the ip address of your TXT):
 
 ```
-scp test.py root@192.168.0.12:/opt/ftc/apps/test/
+scp test.py root@192.168.0.12:/opt/ftc/apps/user/191fe5a6-313b-4083-af65-d1ad7fd6d281/
 ```
 
-This will copy the new `test.py` file into the correct directory on the TXT. The directory target name on the TXT is the name of the ZIP file you initially uploaded without ZIP extension. E.g. if your apps ZIP was named `my_super_app.zip` then the target directory is `/opt/ftc/apps/my_super_app/`
+This will copy the new `test.py` file into the correct directory on the TXT. The directory target name on the TXT is the uuid from the manifest in the ZIP file you initially uploaded. E.g. if your apps manifest contained the line  ```uuid: 191fe5a6-313b-4083-af65-d1ad7fd6d281``` then the target directory is `/opt/ftc/apps/user/191fe5a6-313b-4083-af65-d1ad7fd6d281`
 
 You can now start your updated app on the TXT using the launcher.
 
@@ -21,12 +21,14 @@ Currently the root password of the TXT is `root`. Later the root login will prob
 
 ## Starting apps via SSH
 
-When apps are being started using the launcher no debug output and no error message are visible. This may be a problem during development. You can launch apps when being logged in into the TXT via SSH. In order to start out test app log into the TXT via SSH first. Then type:
+When apps are being started using the launcher no debug output and no error message are visible. This may be a problem during development. You can launch apps when being logged in into the TXT via SSH (preferrably as user "ftc"). In order to start the test app log into the TXT via SSH first. Then type:
 
 ```
 $ export PYTHONPATH=/opt/ftc
-$ /opt/ftc/apps/test/test.py
+$ /opt/ftc/apps/user/191fe5a6-313b-4083-af65-d1ad7fd6d281/test.py
 ```
+
+Again the path is derived from the UUID in the manifest file of your app.
 
 You'll then see the error messages and debug output on the remote shell.
 
