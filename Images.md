@@ -107,4 +107,6 @@ to limit the current to acceptable values for the TXT.
 ![Print dialog](3dprt_2.png)
 ![Manual control](3dprt_3.png)
 
+# Application console log
 
+![](applog_cube.png)
