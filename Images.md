@@ -93,6 +93,8 @@ to limit the current to acceptable values for the TXT.
 # Rubiks Cube solver
 
 ![](cube1.png)
+![](cube_calib.png)
+![](cube_calib_miss.png)
 
 # TX-Pi, HiRez GUI tests
 
