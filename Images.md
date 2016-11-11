@@ -110,3 +110,9 @@ to limit the current to acceptable values for the TXT.
 # Application console log
 
 ![](applog_cube.png)
+
+# PiPower adapter
+
+![](pipower_parts.jpg)
+![](pipower_assemböed.jpg)
+![](pipower_use.jpg)
