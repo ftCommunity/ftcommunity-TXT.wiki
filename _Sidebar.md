@@ -4,6 +4,7 @@
 * [[[DE] Anleitung: Einrichtung der ftcommunity-TXT-Firmware]]
 * [[[EN] Tutorial: Setting up the ftcommunity-TXT-Firmware]]
 * [[[EN] Tutorial: Getting started using the ftcommunity-TXT-Firmware]]
+* [[[DE] Die erste Anwendung]]
 
 ### Tutorials for App-development
 * [[Tutorial 1: The first app]]
