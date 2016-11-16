@@ -114,5 +114,5 @@ to limit the current to acceptable values for the TXT.
 # PiPower adapter
 
 ![](pipower_parts.jpg)
-![](pipower_assemböed.jpg)
+![](pipower_assembled.jpg)
 ![](pipower_use.jpg)
