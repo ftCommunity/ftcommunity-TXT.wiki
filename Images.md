@@ -118,4 +118,4 @@ to limit the current to acceptable values for the TXT.
 ![](pipower_use.jpg)
 
 # Blockly
-![](blockly1.jpg)
+![](blockly1.png)
