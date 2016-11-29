@@ -11,6 +11,7 @@
 # App launcher demo and some demo apps
 
 ![](ftc_launcher.png)
+![](launcher.png)
 ![](ftc_app_about.png)
 ![](ftc_app_calc.png)
 ![](ftc_app_clock.png)
