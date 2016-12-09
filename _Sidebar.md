@@ -10,6 +10,7 @@
 * [[Tutorial 1: The first app]]
 * [[Tutorial 2: Development]]
 * [[Tutorial 3: Controlling a model]]
+* [[How to implement internationalization (i18n)]]
 
 ### Users' Corner
 * [[Images of the TXT, UI and Apps |Images]]
