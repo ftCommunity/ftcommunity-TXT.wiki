@@ -119,3 +119,6 @@ to limit the current to acceptable values for the TXT.
 
 # Blockly
 ![](blockly1.png)
+
+# Launcher progress
+![](launcher.png)
