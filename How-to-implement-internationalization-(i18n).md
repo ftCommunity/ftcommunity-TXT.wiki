@@ -82,6 +82,19 @@ self.installTranslator(translator)
 
 See e.g. the [```about```](https://github.com/ftCommunity/ftcommunity-TXT/tree/master/board/fischertechnik/TXT/rootfs/opt/ftc/apps/system/about) as an example.
 
+## Modifying the manifest
+
+The app name being displayed in the launcher can also be translated. A
+language specific section can be added containing these. E.g. the following
+lines can be appended to the about apps manifest for a german name and
+a german description:
+
+```
+[de]
+name: Über
+desc: Über die Community-Firmware
+```
+
 ## Testing
 
 The translation can be tested on a PC using the ```LC_ALL``` enviroment
