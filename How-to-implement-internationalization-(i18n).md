@@ -13,7 +13,7 @@ sudo apt-get install pyqt4-dev-tools qt4-linguist-tools qt4-dev-tools
 ## Marking strings for translation
 
 There are several ways of marking strings inside a PyQt application for
-translation. The preferred way is to use ```QCoreApplication.translate()```. It's simple wrapped around any string that is going to be translated.
+translation. The preferred way is to use ```QCoreApplication.translate()```. It's simply wrapped around any string that is going to be translated.
 
 E.g.
 
@@ -94,6 +94,18 @@ a german description:
 name: Über
 desc: Über die Community-Firmware
 ```
+
+Don't translate the category! This will be translated inside the launcher
+automatically. Plase choose one of the following categories to allow for
+automatic translation:
+
+ * System
+ * Models
+ * Tools
+ * Demos
+
+Other categories will be ignored and the app will only show up in the 
+"All" category only.
 
 ## Testing
 
