@@ -10,6 +10,8 @@ following command:
 sudo apt-get install pyqt4-dev-tools qt4-linguist-tools qt4-dev-tools
 ```
 
+Windows versions of these tools are [also available](https://www.linux-apps.com/content/show.php/Qt+Linguist+Download?content=89360).
+
 ## Marking strings for translation
 
 There are several ways of marking strings inside a PyQt application for
