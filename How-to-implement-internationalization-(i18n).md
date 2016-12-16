@@ -13,9 +13,9 @@ https://github.com/ftCommunity/ftcommunity-apps/tree/master/packages/calc
 
 Look out of files named ```<app>_XX.ts``` and ```<app>_XX.qm```. If these are present then the app itself already supports
 translations. In case of the calculator there are e.g. ```calc_de.ts``` and ```calc_de.qm``` which are the german translations
-of the app. 
+of the app. If no such files are present then the app is not prepared for translations yet and you need to contact the app developer before you can proceed.
 
-You can now take the ```calc_de.ts``` file and rename the language indicator it to match your language (currently de for german, nl for dutch and fr for french). If you e.g. want to translate the calculator to dutch then rename ```calc_de.ts``` to ```calc_nl.ts```.
+If the app is prepared for translation you can now take the ```calc_de.ts``` file and rename the language indicator to match your language (currently de for german, nl for dutch and fr for french). If you e.g. want to translate the calculator to dutch then rename ```calc_de.ts``` to ```calc_nl.ts```.
 
 Now open that file in [linguist](https://www.linux-apps.com/content/show.php/Qt+Linguist+Download?content=89360). Go to settings and change the target language to your language. Finally use linguist to translate all the strings. Please try to keep strings the same length to make sure the translated strings still fit onto the screen.
 
