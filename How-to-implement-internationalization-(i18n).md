@@ -15,11 +15,13 @@ Look out of files named ```<app>_XX.ts``` and ```<app>_XX.qm```. If these are pr
 translations. In case of the calculator there are e.g. ```calc_de.ts``` and ```calc_de.qm``` which are the german translations
 of the app. 
 
-You can now take the ```calc_de.ts``` file and rename the language indicator it to match your language (currently de for german, nl for dutch and fr for french). If you e.g. want to translate the calculator to dutch then rename calc_de.ts to ```calc_nl.ts```.
+You can now take the ```calc_de.ts``` file and rename the language indicator it to match your language (currently de for german, nl for dutch and fr for french). If you e.g. want to translate the calculator to dutch then rename ```calc_de.ts``` to ```calc_nl.ts```.
 
 Now open that file in [linguist](https://www.linux-apps.com/content/show.php/Qt+Linguist+Download?content=89360). Go to settings and change the target language to your language. Finally use linguist to translate all the strings. Please try to keep strings the same length to make sure the translated strings still fit onto the screen.
 
-Once you are done send the resulting ```<app>_XX.ts``` file to the apps developer. You can usually find the
+Now use a text editor to modify the ```manifest``` file. Add a new section for your language (e.g. [nl] for dutch) and create additional entries for the app name and the app description in your language.
+
+Once you are done send the resulting ```<app>_XX.ts``` file and the modified ```manifest``` to the app developer. You can usually find the
 email in the ```manifest``` file. The developer will then release a new version of his app including your
 translations.
 
