@@ -19,7 +19,7 @@ You can now take the ```calc_de.ts``` file and rename the language indicator it 
 
 Now open that file in [linguist](https://www.linux-apps.com/content/show.php/Qt+Linguist+Download?content=89360). Go to settings and change the target language to your language. Finally use linguist to translate all the strings. Please try to keep strings the same length to make sure the translated strings still fit onto the screen.
 
-Now use a text editor to modify the ```manifest``` file. Add a new section for your language (e.g. [nl] for dutch) and create additional entries for the app name and the app description in your language.
+Finally use a text editor to modify the ```manifest``` file. Add a new section for your language (e.g. [nl] for dutch) and create additional entries for the app name and the app description in your language.
 
 Once you are done send the resulting ```<app>_XX.ts``` file and the modified ```manifest``` to the app developer. You can usually find the
 email in the ```manifest``` file. The developer will then release a new version of his app including your
