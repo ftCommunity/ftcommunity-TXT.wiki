@@ -1,5 +1,7 @@
 # Fischertechnik TXT Community Firmware
 
+Warning: This tutorial is outdated and needs to be updated!
+
 ## Tutorial #1: The first app
 
 This tutorial is meant to give a basic introduction on how an application

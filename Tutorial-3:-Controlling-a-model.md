@@ -1,5 +1,7 @@
 # Fischertechnik TXT Community Firmware
 
+Warning: This tutorial is outdated and needs to be updated!
+
 ## Tutorial #3: Controlling a model
 
 The previous tutorials have show how to get started with an app ([[Tutorial 1: The first app]]) and how to ease development
