@@ -6,8 +6,18 @@ The size of the SD card is not that important, anything from 1 GB upward will do
 
 SD card speed is a little bit more important. A very slow SD card can slow down the TXT-Community-Firmware noticeably, especially when the "Simple Layout" is used for installation. If you have to choose between SD card size and speed, go for speed.
 
+
+***
+### Note for manual builds in 2017
+For all manual builds after December 26, 2016, the installation process has changed. Please use a plain SD-card of up to 32GB (more precisely: one that is formatted with FAT32) and follow the instructions for the "Simple Layout" below. 
+
+The Wiki will be updated only after a new release is published.
+If you are building the firmware yourself and require further information on the new structure of the SD-Card, please see https://forum.ftcommunity.de/viewtopic.php?f=33&t=3903 for details (German only, unfortunately). 
+***
+
+
 # Overview
-As of May 2nd, 2016, two options are available to install the TXT-Community-Firmware on the SD-card. We call them _Simple Layout_ and _Advanced Layout_.
+As of May 2nd, 2016 (and until December 26, 2016, i.e. mainly for the downloadable release 0.9.2), two options are available to install the TXT-Community-Firmware on the SD-card. We call them _Simple Layout_ and _Advanced Layout_.
 
 - The Simple Layout 
     - can easily be set up by just copying three files to any SD card as it is shipped from the factory; i.e. having one big partition formatted with the FAT32 file system.
