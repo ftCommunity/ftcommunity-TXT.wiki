@@ -41,6 +41,15 @@ From a linux system, on the console with the working directory being the ftcommu
 Now, reboot the TXT. Be sure to shut it down by pressing the blue power button until "Shutting down..." is shown in the display. Release the button when you see the text, otherwise it will be turned off the hard way a few seconds later.
 
 ## For the Advanced Layout (=partitioned SD-Card)
+***
+### Note for updating to builds created in 2017
+For all manual builds after December 26, 2016, the "Advanced Layout" as described below is no longer in use. If you want to upgrade your current "Advanced Layout", please see https://forum.ftcommunity.de/viewtopic.php?f=33&t=3903 for details (German only, unfortunately).
+
+It might however be easier to just start from scratch by reformatting your SD-Card to use only one FAT32-partition and installing the ftcommunity-TXT-firmware (from your own build) as described here under Simple Layout: [[Configuring-the-microSD-card#simple-layout-of-sd-card]].
+
+The Wiki will be updated only after a new release is published.
+***
+
 Adapt the IP (192.168.7.2) to the IP of your TXT  
 
 1. On the TXT  
