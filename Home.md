@@ -10,6 +10,4 @@ Please use the following links for a quick start:
 
 Find more Wiki links in the right navigation sidebar of this page.
 
-<center>
 ![TXT](https://raw.githubusercontent.com/wiki/ftCommunity/ftcommunity-TXT/txt_cw.jpg)
-</center>
