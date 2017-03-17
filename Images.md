@@ -128,3 +128,9 @@ to limit the current to acceptable values for the TXT.
 ![](launcher2_2.png)
 ![](launcher2_3.png)
 ![](launcher2_4.png)
+
+# fischertechnik PI
+![](ft-pi_1.jpg)
+![](ft-pi_2.jpg)
+![](ft-pi_3.jpg)
+
