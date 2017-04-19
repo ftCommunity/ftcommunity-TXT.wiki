@@ -44,13 +44,13 @@ The same can be achived with netcat. E.g. `echo "stop-app" | nc 192.168.0.12 900
 
 ## Running TXT apps on the PC
 
-Using the TXT for development still isn't very convenient. Fortunately TXT apps can be run an a PC. Currently all TXT apps are based on the [Python](https://www.python.org/) language and the [Qt Framework](http://www.qt.io/). The combination of both is named [PyQt](https://riverbankcomputing.com/software/pyqt/intro). PyQt comes pre-installed with the TXT community firmware. When running TXT apps on a PC PyQt has to be installed in the PC.
+Using the TXT for development still isn't very convenient. Fortunately TXT apps can be run an a PC. Currently all TXT apps are based on the [Python](https://www.python.org/) language and the [Qt Framework](http://www.qt.io/). The combination of both is named [PyQt](https://riverbankcomputing.com/software/pyqt/intro). PyQt comes pre-installed with the TXT community firmware. When running TXT apps on a PC PyQt4 has to be installed in the PC.
 
 Another approach to integrate Python with Qt is named `PySide`. We are not using PySide on the TXT. But PyQt and PySide are quite similar and it may possible to run TXT apps under PySide with minimal modifications. But this has not been tested.
 
 ### Using a Linux PC
 
-PyQt is available for all major linux distributions. Use your favorite package managager and search for a package named `pyqt` or `python-qt` or similar. Install this on your PC.
+PyQt4 is available for all major linux distributions. Use your favorite package managager and search for a package named `pyqt` or `python-qt` or similar. Install this on your PC.
 
 The TXT apps come with a special Qt TXT theming. In order to run TXT apps on the PC the files implementing this theme have also to be installed on the PC.
 
@@ -88,7 +88,7 @@ Small font rendering differences on TXT (left) and PC (right)
 On all Versions which python supports is it possible to develop and test applications for the 
 TXT.
 
-At first you need a python version, which is ok with the PyQt Version: For this you need to check first which Python version you need. Look at: https://www.riverbankcomputing.com/software/pyqt/download, there is a part which 
+At first you need a python version, which is ok with the PyQt4 Version: For this you need to check first which Python version you need. Look at: https://www.riverbankcomputing.com/software/pyqt/download, there is a part which 
 is called „Binary Packages“ go there and downloads one version (64bit/32bit) for every download look for the Python version.
 
 **Example:**
@@ -101,7 +101,7 @@ Your version is a 64bit version.
 Now download (https://www.python.org/download/releases/3.4.3/) and install the Python 
 version which you found before.
 Now you can go through the installer.
-Now you should be able to start PyQt Programs!
+Now you should be able to start PyQt4 Programs!
 
 Before you can start developing you Programs you must first download one file and one 
 directory. Go for it at https://github.com/ftCommunity/ftcommunity-TXT/tree/master/board/fischertechnik/TXT/rootfs/opt/ftc and download the themes folder and next to the `TxtStyle.py` file. Copy it into your Path in which your Python program is.
