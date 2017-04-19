@@ -48,6 +48,8 @@ Using the TXT for development still isn't very convenient. Fortunately TXT apps 
 
 Another approach to integrate Python with Qt is named `PySide`. We are not using PySide on the TXT. But PyQt and PySide are quite similar and it may possible to run TXT apps under PySide with minimal modifications. But this has not been tested.
 
+Attention: PyQt4 must be installed. PyQt5 is currently not working with the Community firmware
+
 ### Using a Linux PC
 
 PyQt4 is available for all major linux distributions. Use your favorite package managager and search for a package named `pyqt` or `python-qt` or similar. Install this on your PC.
