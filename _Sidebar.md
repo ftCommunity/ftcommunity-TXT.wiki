@@ -13,7 +13,7 @@
 * [[[EN] How to implement internationalization (i18n)]]
 
 ### Users' Corner
-* [[[EN] Images of the TXT, UI and Apps |Images]]
+* [[[EN] Images of the TXT, UI and Apps | [EN] Images]]
 * [[[EN] TXT users and password policy]]
 * [[[EN] Tricks for the factory firmware]]
 
@@ -25,7 +25,7 @@
 * [[[EN] UI-Concept]]
 
 
-**[[How to: Build and install ft:c-TXT firmware from scratch]]**
+**[[How to: Build and install ft:c-TXT firmware from scratch|[EN]How to: Build and install ft:c-TXT firmware from scratch]]**
 * [[[EN] Prerequisites]]
 * [[[EN] Preparing the TXT controller]]
 * [[[EN] Building the firmware]]
