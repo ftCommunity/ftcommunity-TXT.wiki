@@ -25,7 +25,7 @@
 * [[[EN] UI-Concept]]
 
 
-**[[How to: Build and install ft:c-TXT firmware from scratch|[EN]How to: Build and install ft:c-TXT firmware from scratch]]**
+**[[How to: Build and install ft:c TXT firmware from scratch|[EN] How to: Build and install ft:c TXT firmware from scratch]]**
 * [[[EN] Prerequisites]]
 * [[[EN] Preparing the TXT controller]]
 * [[[EN] Building the firmware]]
