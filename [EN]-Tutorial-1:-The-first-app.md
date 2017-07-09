@@ -1,6 +1,6 @@
 # Fischertechnik TXT Community Firmware
 
-Warning: This tutorial is outdated and needs to be updated!
+Warning: This tutorial is outdated (valid for 0.9.2) and needs to be updated!
 
 ## Tutorial #1: The first app
 
