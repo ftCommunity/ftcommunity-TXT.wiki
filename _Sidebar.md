@@ -1,7 +1,6 @@
 ## Users
 
 ### QuickStart
-* [[[DE] Die erste Anwendung]]
 * [[[EN] Tutorial: Setting up the ftcommunity-TXT-Firmware]]
 * [[[EN] Tutorial: Getting started using the ftcommunity-TXT-Firmware]]
 
