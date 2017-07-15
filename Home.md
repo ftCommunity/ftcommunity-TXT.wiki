@@ -6,7 +6,7 @@ firmware for the Fischertechnik TXT brick.
 Please use the following links for a quick start:
 
   * [English quick start quide](https://github.com/ftCommunity/ftcommunity-TXT/wiki/%5BEN%5D-Tutorial%3A-Setting-up-the-ftcommunity-TXT-Firmware)
-  * [Deutsche Kurzanleitung](https://github.com/ftCommunity/ftcommunity-TXT/wiki/%5BDE%5D-Anleitung%3A-Einrichtung-der-ftcommunity-TXT-Firmware)
+  * [Deutsche Kurzanleitung](http://cfw.ftcommunity.de/ftcommunity-TXT/de/getting-started/installation.html)
 
 Find more Wiki links in the right navigation sidebar of this page.
 
