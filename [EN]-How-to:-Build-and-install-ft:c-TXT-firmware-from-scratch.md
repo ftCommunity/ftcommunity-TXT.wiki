@@ -6,9 +6,9 @@ To run the original firmware, remove the microSD-card before switching on the TX
 This how-to is based on and tested with software and utilities available on March 26, 2016.
 
 Use the menu on the left for information on the individual steps:
-* [[Prerequisites]]
-* [[Preparing the TXT controller]]
-* [[Building the firmware]]
-* [[Configuring the microSD card]]
-* [[Using the TXT with the ftcommunity firmware]]
-* [[Updating the firmware]]
+* [[[EN]-Prerequisites]]
+* [[[EN]-Preparing the TXT controller]]
+* [[[EN]-Building the firmware]]
+* [[[EN]-Configuring the microSD card]]
+* [[[EN]-Using the TXT with the ftcommunity firmware]]
+* [[[EN]-Updating the firmware]]
