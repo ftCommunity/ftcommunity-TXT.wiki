@@ -3,20 +3,23 @@ You can display the serial console from the TXT controler with a USB to TTL adap
 The EXT interface from the controller is occupied as follows:
 
 ```
-RX
-| reserved
-| | I2C-Data
-| | | Extension
-| | | | GND
-| | | | |
-O O O O O
-O O O O O
-| | | | |
-| | | | Extension
-| | | Extension
-| | I2C-Clock
-| reserved
-TX
+  RX
+  | reserved
+  | | I2C-Data
+  | | | Extension
+  | | | | GND
+  | | | | |
+  | +–––+ |
++–––+   +–––+
+| O O O O O |
+| O O O O O |
++–––––––––––+
+  | | | | |
+  | | | | Extension
+  | | | Extension
+  | | I2C-Clock
+  | reserved
+  TX
 ```
 
 When wiring, make sure that RX and TX are cross-connected:
