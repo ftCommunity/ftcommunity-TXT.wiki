@@ -25,7 +25,7 @@ When wiring, make sure that RX and TX are cross-connected:
 * RX <-> TX
 * GND <-> GND
 
-Then the console can be opened with the Mac as follows:
+Then the console can be opened with the OSX or Linux as follows:
 
 `screen /dev/tty.SLAB_USBtoUART 115200`
 
