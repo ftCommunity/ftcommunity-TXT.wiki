@@ -33,5 +33,5 @@
 
 
 **Developer's Tools**
-* [[[EN] Serial Console]]
+* [[Serial Console]]
 * [[[EN] Startup-Logs for Debugging]]
