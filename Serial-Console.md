@@ -29,6 +29,6 @@ Then the console can be opened with the OSX or Linux as follows:
 
 `screen /dev/tty.SLAB_USBtoUART 115200`
 
-Access with other operating systems is also possible.
+Access with [other operating systems](https://wiki.onion.io/Tutorials/Connecting-to-Omega-via-Serial-Terminal) is also possible.
 
 Finally, the TXT can be turned on and you can see the boot process.
